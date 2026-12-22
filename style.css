@@ -1,35 +1,186 @@
-/* TODO (Dominik): vlastní design – barvy, fonty, layout.
-   Tohle je jen minimální kostra, aby ukázkový prvek fungoval. */
-* { box-sizing: border-box; }
-body {
-  font-family: system-ui, sans-serif;
-  margin: 0 auto;
-  max-width: 760px;
-  padding: 16px;
-  line-height: 1.5;
+/* Design: krémová, béžová, bílá a modrá, liquid glass,
+   světlý/tmavý režim podle nastavení prohlížeče. */
+:root {
+  color-scheme: light dark;
+  --pozadi: #f7f0df;
+  --text: #1f2a37;
+  --akcent: #007aff;
+  --akcent-tmavsi: #0066d6;
+  --sloupec: #e9ddc6;
+  --sklo: rgba(255, 255, 255, 0.74);
+  --sklo-panel: rgba(255, 255, 255, 0.56);
+  --sklo-okraj: rgba(255, 255, 255, 0.85);
+  --odlesk: rgba(255, 255, 255, 0.9);
+  --stin: 0 12px 32px rgba(96, 76, 38, 0.14);
+  --pixel-modra: rgba(0, 122, 255, 0.16);
+  --pixel-bezova: rgba(190, 160, 105, 0.28);
+  --pixel-kremova: rgba(255, 255, 255, 0.75);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pozadi: #191c23;
+    --text: #f6f0e2;
+    --akcent: #0a84ff;
+    --akcent-tmavsi: #0070e0;
+    --sloupec: #333947;
+    --sklo: rgba(38, 44, 58, 0.66);
+    --sklo-panel: rgba(29, 33, 44, 0.6);
+    --sklo-okraj: rgba(255, 255, 255, 0.22);
+    --odlesk: rgba(255, 255, 255, 0.18);
+    --stin: 0 12px 32px rgba(0, 0, 0, 0.38);
+    --pixel-modra: rgba(90, 160, 255, 0.2);
+    --pixel-bezova: rgba(216, 190, 140, 0.16);
+    --pixel-kremova: rgba(246, 240, 226, 0.1);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 880px;
+  padding: 36px 20px 72px;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--pozadi);
+  background-image:
+    radial-gradient(circle, var(--pixel-modra) 1.5px, transparent 1.7px),
+    radial-gradient(circle, var(--pixel-bezova) 1.5px, transparent 1.7px),
+    radial-gradient(circle, var(--pixel-kremova) 1.5px, transparent 1.7px);
+  background-size: 28px 28px, 38px 38px, 46px 46px;
+  background-position: 0 0, 13px 19px, 24px 7px;
+}
+
+h1, h2 {
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2rem, 6vw, 3.2rem); }
+h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); margin-top: 0; }
+
+header, section {
+  background: var(--sklo-panel);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--sklo-okraj);
+  border-radius: 24px;
+  box-shadow: var(--stin), inset 0 1px 0 var(--odlesk);
+  padding: 30px;
+  margin: 24px 0;
+}
+
 .dvojice {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 22px;
+  justify-items: center;
+  margin: 24px 0;
 }
+
+/* Karta ve tvaru skutečného telefonu */
 .karta {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 16px;
+  align-items: stretch;
+  gap: 14px;
+  width: min(100%, 280px);
+  aspect-ratio: 9 / 19;
+  padding: 26px 22px 30px;
+  font: inherit;
   font-size: 1rem;
+  text-align: left;
+  color: var(--text);
+  background: var(--sklo);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  backdrop-filter: blur(20px) saturate(170%);
+  border: 1px solid var(--sklo-okraj);
+  border-radius: 36px;
+  box-shadow: var(--stin), inset 0 1px 0 var(--odlesk);
   cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
+
+/* Výřez fotoaparátu jako na telefonu */
+.karta::before {
+  content: "";
+  align-self: center;
+  width: 84px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--text);
+  opacity: 0.88;
+  margin-bottom: 18px;
+}
+
+.karta:hover {
+  transform: translateY(-4px) scale(1.01);
+  border-color: var(--akcent);
+  box-shadow: 0 18px 40px rgba(96, 76, 38, 0.2), inset 0 1px 0 var(--odlesk);
+}
+
+.karta:active { transform: scale(0.98); }
+
+.karta:focus-visible, #dalsi:focus-visible {
+  outline: 3px solid var(--akcent);
+  outline-offset: 3px;
+}
+
+.jmeno { font-size: 1.35rem; font-weight: 800; line-height: 1.25; }
+
 .sloupec {
   display: block;
-  height: 18px;
-  background: #e5e5e5;
+  height: 20px;
+  margin-top: auto;
+  background: var(--sloupec);
+  border-radius: 999px;
+  overflow: hidden;
 }
+
 .vypln {
   display: block;
   height: 100%;
   width: 0;
-  background: #4a7dff;
+  background: var(--akcent);
+  border-radius: 999px;
   transition: width 0.6s ease;
+}
+
+.hodnota { min-height: 1.6em; font-weight: 800; color: var(--akcent); }
+
+#vysledek { font-size: 1.15rem; font-weight: 800; min-height: 1.6em; }
+
+/* Tlačítko jako na iOS */
+#dalsi {
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--akcent);
+  border: none;
+  border-radius: 999px;
+  padding: 14px 30px;
+  box-shadow: 0 8px 22px rgba(0, 122, 255, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease, filter 0.15s ease;
+}
+
+#dalsi:hover { background: var(--akcent-tmavsi); }
+
+#dalsi:active {
+  filter: brightness(0.92);
+  transform: scale(0.97);
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--akcent);
+}
+
+@media (max-width: 620px) {
+  body { padding: 20px 14px 48px; }
+  header, section { padding: 22px; border-radius: 20px; }
+  .dvojice { grid-template-columns: 1fr; }
 }
