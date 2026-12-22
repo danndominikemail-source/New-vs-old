@@ -10,10 +10,21 @@
 // Každé kolo = jedna dvojice telefonů. Hodnota = Geekbench skóre.
 const kola = [
   {
-    a: { jmeno: "TODO telefon A", hodnota: 100 },
-    b: { jmeno: "TODO telefon B", hodnota: 60 },
+    a: { jmeno: "iPhone 11", hodnota: 1707 },
+    b: { jmeno: "Redmi Note 14", hodnota: 725 },
   },
-  // TODO (Dominik): přidej další 3 dvojice ve stejném tvaru.
+  {
+    a: { jmeno: "iPhone XS", hodnota: 1306 },
+    b: { jmeno: "Galaxy A16 5G", hodnota: 965 },
+  },
+  {
+    a: { jmeno: "OnePlus 8 Pro", hodnota: 1132 },
+    b: { jmeno: "Galaxy A17 5G", hodnota: 723 },
+  },
+  {
+    a: { jmeno: "Galaxy S10", hodnota: 839 },
+    b: { jmeno: "Galaxy A16 5G", hodnota: 965 },
+  },
 ];
 
 let indexKola = 0;
@@ -56,8 +67,8 @@ function odhal(vybrana) {
   if (spravne) skore++;
 
   // TODO (Dominik): vlastní text výsledku místo TODO
-  const spravneText = "TODO správně";
-  const spatneText = "TODO špatně";
+  const spravneText = "Přesně tak";
+  const spatneText = "Novější neznamená rychlejší";
   vysledek.textContent =
     (spravne ? spravneText : spatneText) +
     " (" + skore + "/" + (indexKola + 1) + ")";
