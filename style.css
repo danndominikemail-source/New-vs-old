@@ -1,0 +1,35 @@
+/* TODO (Dominik): vlastní design – barvy, fonty, layout.
+   Tohle je jen minimální kostra, aby ukázkový prvek fungoval. */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 16px;
+  line-height: 1.5;
+}
+.dvojice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.karta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.sloupec {
+  display: block;
+  height: 18px;
+  background: #e5e5e5;
+}
+.vypln {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #4a7dff;
+  transition: width 0.6s ease;
+}
