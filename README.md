@@ -40,3 +40,7 @@ Dominik si všiml, že i osm let starý flagship může být výkonnější než
 - [Techrankup](https://techrankup.com/) – žebříčky a porovnání telefonů
 - [Bazoš](https://www.bazos.cz/) a [Heureka](https://www.heureka.cz/) – orientační ceny bazarových a nových telefonů
 - Použité telefony ve hře: iPhone XS, iPhone 11, Galaxy S10, OnePlus 8 Pro, Redmi Note 14, Galaxy A16 5G, Galaxy A17 5G
+
+## Credits
+
+30% helped with Muse personal assistant
