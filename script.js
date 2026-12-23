@@ -268,6 +268,12 @@ const preklady = [
 ["– specifikace telefonů","– phone specifications","– характеристики телефонов","– specyfikacje telefonów","– Telefonspezifikationen","– especificaciones de los teléfonos","– caractéristiques des téléphones"]
 ];
 const nahrady = [
+["(skládací)","(foldable)","(складной)","(składany)","(faltbar)","(plegable)","(pliant)"],
+["skládací","foldable","складной","składany","faltbar","plegable","pliant"],
+["ohebný","foldable","гибкий","giętki","faltbar","flexible","flexible"],
+["šíleně předražené","insanely overpriced","безумно дорого","szaleńczo przedrożone","wahnsinnig überteuert","locamente caro","follement trop cher"],
+["předražené","overpriced","дорого","przedrożone","überteuert","caro","trop cher"],
+["předražený","overpriced","дорогой","przedrożony","überteuert","caro","trop cher"],
 ["ŠÍLENĚ PŘEDRAŽENÝ BUDGET","INSANELY OVERPRICED BUDGET","БЕЗУМНО ДОРОГОЙ БЮДЖЕТНЫЙ","SZALEŃCZO PRZEDROŻONY BUDŻETOWY","WAHNSINNIG ÜBERTEUERTES BUDGET-HANDY","ECONÓMICO LOCAMENTE CARO","BUDGET FOLLEMENT TROP CHER"],
 ["ŠÍLENĚ PŘEDRAŽENÉ","INSANELY OVERPRICED","БЕЗУМНО ДОРОГО","SZALEŃCZO PRZEDROŻONE","WAHNSINNIG ÜBERTEUERT","LOCAMENTE CARO","FOLLEMENT TROP CHER"],
 ["ŠÍLENĚ PŘEDRAŽENÝ","INSANELY OVERPRICED","БЕЗУМНО ДОРОГОЙ","SZALEŃCZO PRZEDROŻONY","WAHNSINNIG ÜBERTEUERT","LOCAMENTE CARO","FOLLEMENT TROP CHER"],
