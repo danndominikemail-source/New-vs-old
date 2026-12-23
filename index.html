@@ -8,6 +8,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Dekorativní pozadí: originální generické symboly, žádná loga značek. -->
+  <div class="pozadi-symboly" aria-hidden="true">
+    <svg class="symbol s1" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="18" y="6" width="28" height="52" rx="7"/><line x1="28" y1="50" x2="36" y2="50"/></svg>
+    <svg class="symbol s2" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="18" y="18" width="28" height="28" rx="4"/><rect x="27" y="27" width="10" height="10"/><path d="M24 18V8M32 18V8M40 18V8M24 56V46M32 56V46M40 56V46M18 24H8M18 32H8M18 40H8M56 24H46M56 32H46M56 40H46"/></svg>
+    <svg class="symbol s3" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="8" y="22" width="42" height="22" rx="6"/><path d="M56 29v8"/><line x1="17" y1="33" x2="34" y2="33"/></svg>
+    <svg class="symbol s4" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="8" y="20" width="48" height="34" rx="8"/><circle cx="32" cy="37" r="10"/><path d="M22 20l4-7h12l4 7"/></svg>
+    <svg class="symbol s5" viewBox="0 0 64 64" fill="currentColor"><polygon points="37,4 16,37 30,37 26,60 49,27 34,27"/></svg>
+    <svg class="symbol s6" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="18" y="6" width="28" height="52" rx="7"/><circle cx="32" cy="50" r="2" fill="currentColor"/></svg>
+    <svg class="symbol s7" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="18" y="18" width="28" height="28" rx="4"/><circle cx="32" cy="32" r="6"/><path d="M24 18V8M40 18V8M24 56V46M40 56V46M18 24H8M18 40H8M56 24H46M56 40H46"/></svg>
+    <svg class="symbol s8" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="8" y="20" width="48" height="34" rx="8"/><circle cx="32" cy="37" r="10"/><circle cx="48" cy="27" r="1" fill="currentColor"/></svg>
+    <svg class="symbol s9" viewBox="0 0 64 64" fill="currentColor"><polygon points="37,4 16,37 30,37 26,60 49,27 34,27"/></svg>
+    <svg class="symbol s10" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="8" y="22" width="42" height="22" rx="6"/><path d="M56 29v8"/><line x1="17" y1="33" x2="42" y2="33"/></svg>
+  </div>
   <header>
     <!-- TODO (Dominik): vlastní nadpis a úvodní text, psaný tebou -->
     <h1>Levný moderní telefon? NE! Starší flagship.</h1>
@@ -20,6 +33,9 @@
          přidat další kola, skóre a vlastní texty. -->
     <section id="hra">
       <h2>Který je v benchmarku lepší?</h2>
+      <button id="hra-prepinac" class="prepinac" type="button" aria-expanded="true" aria-controls="hra-obsah">Minimalizovat</button>
+      <p id="konecne-skore" hidden></p>
+      <div id="hra-obsah">
       <div class="dvojice">
         <button class="karta" id="karta-a" type="button">
           <span class="jmeno">TODO telefon A</span>
@@ -34,12 +50,15 @@
       </div>
       <p id="vysledek"></p>
       <button id="dalsi" type="button" hidden>Další kolo</button>
-    </section>
+    </div>    </section>
 
     <!-- TODO (Dominik): sekce posuvníku rozpočtu (input type=range) -->
     <section id="rozpocet">
       <h2>Kolik dáš, tolik dostaneš. Ale co?</h2>
-      <!-- TODO: slider + výpis, co se za danou cenu dá koupit -->
+      <!-- TODO (Dominik): texty k rozpočtu si přepiš vlastními slovy. -->
+      <label for="rozpocet-slider">Rozpočet: <strong id="rozpocet-hodnota">5 000 Kč</strong></label>
+      <input id="rozpocet-slider" type="range" min="2000" max="7000" step="500" value="5000">
+      <div id="rozpocet-vypis" class="rozpocet-vypis" aria-live="polite"></div>
     </section>
 
     <!-- TODO (Dominik): sekce vysvětlení (čip, úložiště, baterie,

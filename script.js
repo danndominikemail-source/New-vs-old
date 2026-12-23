@@ -84,3 +84,97 @@ dalsi.addEventListener("click", () => {
 });
 
 zobrazKolo();
+
+// Tažení dekorativních symbolů v pozadí (myš i dotyk).
+// Automatický pohyb dál řídí CSS, včetně prefers-reduced-motion.
+document.querySelectorAll(".pozadi-symboly .symbol").forEach((symbol) => {
+  symbol.addEventListener("dragstart", (udalost) => udalost.preventDefault());
+  symbol.addEventListener("pointerdown", (udalost) => {
+    udalost.preventDefault();
+    symbol.classList.add("tahani");
+    const ramecek = symbol.getBoundingClientRect();
+    const posunX = udalost.clientX - ramecek.left;
+    const posunY = udalost.clientY - ramecek.top;
+    const deltaX = ramecek.left - symbol.offsetLeft;
+    const deltaY = ramecek.top - symbol.offsetTop;
+    symbol.setPointerCapture(udalost.pointerId);
+
+    function pohyb(e) {
+      const maxX = Math.max(window.innerWidth - symbol.offsetWidth, 0);
+      const maxY = Math.max(window.innerHeight - symbol.offsetHeight, 0);
+      const x = Math.min(Math.max(e.clientX - posunX, 0), maxX);
+      const y = Math.min(Math.max(e.clientY - posunY, 0), maxY);
+      symbol.style.left = (x - deltaX) + "px";
+      symbol.style.top = (y - deltaY) + "px";
+      symbol.style.right = "auto";
+      symbol.style.bottom = "auto";
+    }
+
+    function konec() {
+      symbol.classList.remove("tahani");
+      symbol.removeEventListener("pointermove", pohyb);
+      symbol.removeEventListener("pointerup", konec);
+      symbol.removeEventListener("pointercancel", konec);
+    }
+
+    symbol.addEventListener("pointermove", pohyb);
+    symbol.addEventListener("pointerup", konec);
+    symbol.addEventListener("pointercancel", konec);
+  });
+});
+
+// Minimalizace hry (data ani logika skóre se nemění)
+const hraSekce = document.getElementById("hra");
+const hraPrepinac = document.getElementById("hra-prepinac");
+const konecneSkore = document.getElementById("konecne-skore");
+let hraDokoncena = false;
+function nastavMinimalizaci(min) {
+  hraSekce.classList.toggle("minimalizovana", min);
+  hraPrepinac.setAttribute("aria-expanded", String(!min));
+  hraPrepinac.textContent = min ? (hraDokoncena ? "Rozbalit a hrát znovu" : "Rozbalit") : "Minimalizovat";
+}
+hraPrepinac.addEventListener("click", () => {
+  const min = hraSekce.classList.contains("minimalizovana");
+  if (min && hraDokoncena) {
+    hraDokoncena = false;
+    konecneSkore.hidden = true;
+    indexKola = 0;
+    skore = 0;
+    zobrazKolo();
+  }
+  nastavMinimalizaci(!min);
+});
+[kartaA, kartaB].forEach((karta) => karta.addEventListener("click", () => {
+  if (odhaleno && indexKola === kola.length - 1 && !hraDokoncena) {
+    hraDokoncena = true;
+    konecneSkore.textContent = "Konečné skóre: " + skore + " / " + kola.length;
+    konecneSkore.hidden = false;
+    setTimeout(() => nastavMinimalizaci(true), 1600);
+  }
+}));
+
+// Rozpočet: TODO (Dominik) texty si přepiš vlastními slovy a ověř
+// přesné kapacity baterií a roky podpory; Geekbench je ze hry výše.
+const rozpocetData = [
+  [3000,
+    "<h3>Starý flagship z bazaru</h3><ul><li>iPhone XS – Geekbench 1306, iPhone 11 – 1707, Galaxy S20</li><li>Baterie: zkontroluj zdraví, může být opotřebená</li><li>Podpora: kratší než u nového telefonu</li></ul>",
+    "<h3>Nový budget</h3><ul><li>Redmi Note 14 v akci – Geekbench 725</li><li>Baterie: nová, plná kapacita</li><li>Podpora: delší aktualizace a záruka</li></ul>"],
+  [5000,
+    "<h3>Starý flagship z bazaru</h3><ul><li>iPhone 11 – Geekbench 1707, OnePlus 8 Pro – 1132</li><li>Baterie: záleží na kusu, chtěj dobrý stav</li><li>Podpora: kratší než u nového telefonu</li></ul>",
+    "<h3>Nový budget</h3><ul><li>Galaxy A16 5G – Geekbench 965</li><li>Baterie: nová, plná kapacita</li><li>Podpora: delší aktualizace a záruka</li></ul>"],
+  [7000,
+    "<h3>Lepší kusy starých flagshipů</h3><ul><li>iPhone 11 – Geekbench 1707, iPhone XS – 1306, OnePlus 8 Pro – 1132, Galaxy S10 – 839</li><li>Baterie: za tyhle peníze chtěj ověřený dobrý stav</li><li>Podpora: kratší než u nového telefonu</li></ul>",
+    "<h3>Nový budget</h3><ul><li>Galaxy A17 5G za 6 490 Kč – Geekbench 723</li><li>Baterie: nová, plná kapacita</li><li>Podpora: delší aktualizace a záruka</li></ul>"]
+];
+const rozpocetSlider = document.getElementById("rozpocet-slider");
+const rozpocetHodnota = document.getElementById("rozpocet-hodnota");
+const rozpocetVypis = document.getElementById("rozpocet-vypis");
+function zobrazRozpocet() {
+  const castka = Number(rozpocetSlider.value);
+  rozpocetHodnota.textContent = castka.toLocaleString("cs-CZ") + " Kč";
+  const uroven = rozpocetData.find((d) => castka <= d[0]);
+  rozpocetVypis.innerHTML = "<div>" + uroven[1] + "</div><div>" + uroven[2] + "</div>";
+}
+rozpocetSlider.addEventListener("input", zobrazRozpocet);
+zobrazRozpocet();
+

@@ -184,3 +184,79 @@ input[type="range"] {
   header, section { padding: 22px; border-radius: 20px; }
   .dvojice { grid-template-columns: 1fr; }
 }
+
+/* Pohybující se generické symboly v pozadí (žádná loga značek) */
+.pozadi-symboly {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  color: var(--akcent);
+}
+
+header, section {
+  position: relative;
+  z-index: 1;
+}
+
+.symbol {
+  position: absolute;
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  opacity: 0.13;
+  animation: plovani 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.symbol.tahani {
+  cursor: grabbing;
+  animation-play-state: paused;
+  opacity: 0.28;
+}
+
+.symbol:nth-child(3n) { color: #b79b63; }
+.symbol:nth-child(4n) { animation-name: toceni; animation-timing-function: linear; }
+
+.s1 { width: 110px; top: 5%; left: 3%; animation-duration: 24s; }
+.s2 { width: 76px; top: 14%; right: 6%; animation-duration: 19s; animation-direction: alternate-reverse; }
+.s3 { width: 96px; top: 38%; left: 1%; animation-duration: 27s; }
+.s4 { width: 84px; top: 55%; right: 3%; animation-duration: 21s; animation-direction: alternate-reverse; }
+.s5 { width: 58px; top: 72%; left: 6%; animation-duration: 16s; }
+.s6 { width: 72px; bottom: 6%; right: 10%; animation-duration: 25s; }
+.s7 { width: 64px; top: 8%; left: 42%; animation-duration: 30s; animation-direction: alternate-reverse; }
+.s8 { width: 92px; bottom: 16%; left: 16%; animation-duration: 23s; }
+.s9 { width: 48px; top: 30%; right: 18%; animation-duration: 15s; animation-direction: alternate-reverse; }
+.s10 { width: 80px; bottom: 4%; left: 45%; animation-duration: 26s; }
+
+@keyframes plovani {
+  from { transform: translateY(0) rotate(-8deg); }
+  to { transform: translateY(-38px) rotate(14deg); }
+}
+
+@keyframes toceni {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-24px) rotate(360deg); }
+}
+
+@media (prefers-color-scheme: dark) {
+  .symbol { opacity: 0.18; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .symbol { animation: none; }
+}
+
+/* Minimalizace hry a rozpočet */
+.prepinac { font: inherit; font-weight: 700; color: var(--akcent); background: var(--sklo); border: 1px solid var(--sklo-okraj); border-radius: 999px; padding: 8px 18px; cursor: pointer; box-shadow: var(--stin); }
+#hra.minimalizovana { padding: 18px 24px; }
+#hra.minimalizovana #hra-obsah { display: none; }
+#konecne-skore { font-size: 1.2rem; font-weight: 800; }
+.rozpocet-vypis { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.rozpocet-vypis > div { background: var(--sklo); border: 1px solid var(--sklo-okraj); border-radius: 20px; padding: 18px; box-shadow: var(--stin); }
+@media (max-width: 620px) { .rozpocet-vypis { grid-template-columns: 1fr; } }
+
+
