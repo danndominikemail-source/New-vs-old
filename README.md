@@ -1,12 +1,10 @@
 # New vs Old
 
-<!-- TODO (Dominik): popis a inspiraci napiš vlastními slovy. -->
+## [▶ Hrát online](https://danndominikemail-source.github.io/New-vs-old/)
 
 ## Co to je
 
-TODO (Dominik): 2–3 věty vlastními slovy, o čem explorable je.
-
-Interaktivní stránka, která porovnává starší flagship telefony z bazaru s novými budget telefony: hádací hra, posuvník rozpočtu, vysvětlení a hlasování v závěru.
+New vs Old je interaktivní explorable o tom, jestli se vyplatí starší flagship telefon z bazaru, nebo moderní budget telefon. V hádací hře tipuješ, který telefon je v benchmarku lepší, a posuvníkem rozpočtu 1 000–80 000 Kč si z datasetu 1 321 telefonů necháš ukázat nejlepší starý flagship a nejlepší nový budget do tvého rozpočtu. Nechybí vysvětlení rozdílů, hlasování v závěru a přepínač jazyka CZ + More (angličtina, ruština, polština, němčina, španělština a francouzština).
 
 ## Jak hrát
 
@@ -18,25 +16,27 @@ Interaktivní stránka, která porovnává starší flagship telefony z bazaru s
 
 ## Jak to spustit
 
-Otevři `index.html` v prohlížeči. Žádný build ani instalace nejsou potřeba.
+## [▶ Hrát online](https://danndominikemail-source.github.io/New-vs-old/)
 
-TODO (Dominik): případný odkaz na play link.
+Stačí otevřít play link v prohlížeči. Žádný build ani instalace nejsou potřeba; lokálně jde otevřít i `index.html`.
 
 ## Technologie
 
 - HTML (`index.html`)
 - CSS (`style.css`) – světlý/tmavý režim podle `prefers-color-scheme`, liquid glass panely, animované generické symboly v pozadí
-- JavaScript (`script.js`) – hra, rozpočet, hlasování v prohlížeči
+- JavaScript (`script.js`) – hra, rozpočet, hlasování a přepínač jazyka v prohlížeči
+- Data telefonů v `telefony.json`
 - Žádný framework
 
 ## Inspirace
 
-TODO (Dominik): napiš vlastními slovy, co tě inspirovalo.
+Dominik si všiml, že i osm let starý flagship může být výkonnější než moderní budget telefon. Vysvětluje to bramborovou analogií: nová brambora je neuvařená a drahá, zatímco babička přes ulici prodává uvařenou – sice starší, ale o dost levnější a obecně výhodnější. Jinými slovy: někdy neznamená new is good, občas je lepší old is gold.
 
 ## Zdroje
 
 - [Geekbench Browser](https://browser.geekbench.com/) – výkon telefonů
 - [GSMArena](https://www.gsmarena.com/) – specifikace telefonů
-- Použité telefony: iPhone XS, iPhone 11, Galaxy S10, OnePlus 8 Pro, Redmi Note 14, Galaxy A16 5G, Galaxy A17 5G
-
-TODO (Dominik): doplň případné další zdroje, knihovny nebo assety, které jsi nevytvořil sám.
+- [NanoReview](https://nanoreview.net/en/) – porovnání a výkon telefonů
+- [Techrankup](https://techrankup.com/) – žebříčky a porovnání telefonů
+- [Bazoš](https://www.bazos.cz/) a [Heureka](https://www.heureka.cz/) – orientační ceny bazarových a nových telefonů
+- Použité telefony ve hře: iPhone XS, iPhone 11, Galaxy S10, OnePlus 8 Pro, Redmi Note 14, Galaxy A16 5G, Galaxy A17 5G
