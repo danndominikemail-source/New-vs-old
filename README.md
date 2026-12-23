@@ -30,7 +30,7 @@ Stačí otevřít play link v prohlížeči. Žádný build ani instalace nejsou
 
 ## Inspirace
 
-Dominik si všiml, že i osm let starý flagship může být výkonnější než moderní budget telefon. Vysvětluje to bramborovou analogií: nová brambora je neuvařená a drahá, zatímco babička přes ulici prodává uvařenou – sice starší, ale o dost levnější a obecně výhodnější. Jinými slovy: někdy neznamená new is good, občas je lepší old is gold.
+Všiml jsem si, že i osm let starý flagship může být výkonnější než moderní budget telefon. Vysvětluju to bramborovou analogií: nová brambora je neuvařená a drahá, zatímco babička přes ulici prodává uvařenou – sice starší, ale o dost levnější a obecně výhodnější. Jinými slovy: někdy neznamená new is good, občas je lepší old is gold.
 
 ## Zdroje
 
