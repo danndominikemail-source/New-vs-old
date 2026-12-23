@@ -1,8 +1,8 @@
 {
   "meta": {
-    "popis": "Orientační data pro posuvník rozpočtu 1000-80000 Kč: staré flagshipy (bazar) vs moderní budget telefony (nové) i moderní flagshipy. Položky zahrnují reálné varianty úložiště/RAM a regionálního čipu označené v názvu; Geekbench 6 single-core je typické/zaokrouhlené skóre, ceny jsou orientační české ceny v Kč k prosinci 2026 a mění se podle stavu a akcí.",
+    "popis": "Orientační data pro posuvník rozpočtu 1000-80000 Kč: staré flagshipy (bazar) vs moderní budget telefony (nové) i moderní flagshipy. Položky zahrnují reálné varianty úložiště/RAM a regionálního čipu označené v názvu; Geekbench 6 single-core je typické/zaokrouhlené skóre, ceny jsou orientační české ceny v Kč k prosinci 2026 a mění se podle stavu a akcí. Navíc šílené/předražené luxury a speciální edice (iPhone Duo, foldy, Vertu, Caviar zlaté/titanové edice, Lamborghini/Ducati/Porsche Design, RedMagic/ROG Golden Saga a Titan/Gold varianty) s cenami až k 80000 Kč; u nich je v poznámce podpora označeno PŘEDRAŽENÉ, protože platíš za materiály/logo, ne za vyšší Geekbench výkon. Ceny speciálních edic jsou odstupňované tak, aby se nejlepší flagship do rozpočtu měnil zhruba každé 3000 Kč až do 80000 Kč (vybraný čip/chlazení = jen malý nárůst skóre za velký příplatek); podobný žebříček je i na budget straně v nižších cenách.",
     "aktualizovano": "2026-12-23",
-    "pocet": 1218,
+    "pocet": 1321,
     "rozsah_cen_kc": [
       1200,
       79990
@@ -21,7 +21,10 @@
     "https://support.google.com/nexus/answer/4457705?hl=en-GB",
     "https://www.techrankup.com/en/smartphones-performance-ranking/geekbench-6/",
     "https://www.apple.com/cz/",
-    "https://www.samsung.com/cz/"
+    "https://www.samsung.com/cz/",
+    "https://vertu.com/",
+    "https://caviar.global/",
+    "https://www.honor.com/global/phones/honor-magic7-rsr-porsche-design/"
   ],
   "telefony": [
     {
@@ -65,16 +68,6 @@
       "podpora": "Android 13, konec podpory"
     },
     {
-      "nazev": "Samsung Galaxy S10e",
-      "rok": 2019,
-      "typ": "flagship",
-      "geekbench6_single": 830,
-      "cena_kc": 2000,
-      "cena_typ": "bazar",
-      "baterie_mah": 3100,
-      "podpora": "Android 12, konec podpory"
-    },
-    {
       "nazev": "iPhone X",
       "rok": 2017,
       "typ": "flagship",
@@ -95,6 +88,16 @@
       "podpora": "iOS 18, konec podpory"
     },
     {
+      "nazev": "Samsung Galaxy S10e",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 830,
+      "cena_kc": 2000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3100,
+      "podpora": "Android 12, konec podpory"
+    },
+    {
       "nazev": "iPhone SE (2020)",
       "rok": 2020,
       "typ": "budget",
@@ -113,6 +116,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 3140,
       "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "iPhone XS",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1306,
+      "cena_kc": 2500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2658,
+      "podpora": "iOS 18, konec podpory"
     },
     {
       "nazev": "Nokia 9 PureView",
@@ -143,16 +156,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 3400,
       "podpora": "Android 12, konec podpory"
-    },
-    {
-      "nazev": "iPhone XS",
-      "rok": 2018,
-      "typ": "flagship",
-      "geekbench6_single": 1306,
-      "cena_kc": 2500,
-      "cena_typ": "bazar",
-      "baterie_mah": 2658,
-      "podpora": "iOS 18, konec podpory"
     },
     {
       "nazev": "OnePlus 8T",
@@ -465,66 +468,6 @@
       "podpora": "1 verze Androidu, bezpečnost cca 2 roky"
     },
     {
-      "nazev": "Motorola Moto G35 5G",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 743,
-      "cena_kc": 3500,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "1 verze Androidu, bezpečnost 2 roky"
-    },
-    {
-      "nazev": "Nokia G42 5G",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 750,
-      "cena_kc": 3500,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "2 verze Androidu, bezpečnost do 2026"
-    },
-    {
-      "nazev": "OnePlus 9",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 1540,
-      "cena_kc": 3500,
-      "cena_typ": "bazar",
-      "baterie_mah": 4500,
-      "podpora": "Android 14, konec podpory"
-    },
-    {
-      "nazev": "Samsung Galaxy S21 FE",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 1450,
-      "cena_kc": 3500,
-      "cena_typ": "bazar",
-      "baterie_mah": 4500,
-      "podpora": "Android 15, podpora končí"
-    },
-    {
-      "nazev": "Xiaomi Redmi 13",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 450,
-      "cena_kc": 3500,
-      "cena_typ": "novy",
-      "baterie_mah": 5030,
-      "podpora": "cca 2 verze Androidu"
-    },
-    {
-      "nazev": "Xiaomi Redmi Note 14 4G",
-      "rok": 2025,
-      "typ": "budget",
-      "geekbench6_single": 725,
-      "cena_kc": 3500,
-      "cena_typ": "novy",
-      "baterie_mah": 5500,
-      "podpora": "4 verze Androidu, bezpečnost cca do 2031"
-    },
-    {
       "nazev": "iPhone 11",
       "rok": 2019,
       "typ": "flagship",
@@ -565,6 +508,36 @@
       "podpora": "iOS 26, podpora běží"
     },
     {
+      "nazev": "Motorola Moto G35 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 743,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "1 verze Androidu, bezpečnost 2 roky"
+    },
+    {
+      "nazev": "Nokia G42 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 750,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, bezpečnost do 2026"
+    },
+    {
+      "nazev": "OnePlus 9",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1540,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
       "nazev": "realme C67",
       "rok": 2023,
       "typ": "budget",
@@ -573,6 +546,36 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Samsung Galaxy S21 FE",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Xiaomi Redmi 13",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 450,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5030,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 14 4G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 725,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "4 verze Androidu, bezpečnost cca do 2031"
     },
     {
       "nazev": "Motorola Moto G05 8+128 GB",
@@ -875,6 +878,16 @@
       "podpora": "cca 2 verze Androidu"
     },
     {
+      "nazev": "realme C67 8+128 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 4090,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
       "nazev": "Redmi 15C 8+128 GB",
       "rok": 2025,
       "typ": "budget",
@@ -903,16 +916,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5500,
       "podpora": "4 verze Androidu, bezpečnost cca do 2031"
-    },
-    {
-      "nazev": "realme C67 8+128 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 460,
-      "cena_kc": 4090,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu"
     },
     {
       "nazev": "Samsung Galaxy S9 12+512 GB",
@@ -1045,16 +1048,6 @@
       "podpora": "podpora do 2027"
     },
     {
-      "nazev": "Samsung Galaxy A05s 8+256 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 415,
-      "cena_kc": 4490,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 4 roky"
-    },
-    {
       "nazev": "iPhone 8 256 GB",
       "rok": 2017,
       "typ": "flagship",
@@ -1063,6 +1056,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 1821,
       "podpora": "iOS 16, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy A05s 8+256 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 415,
+      "cena_kc": 4490,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 4 roky"
     },
     {
       "nazev": "Honor X7c",
@@ -1155,6 +1158,16 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iPhone 12",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2815,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "LG V60 ThinQ",
       "rok": 2020,
       "typ": "flagship",
@@ -1215,16 +1228,6 @@
       "podpora": "podpora cca do 2028"
     },
     {
-      "nazev": "iPhone 12",
-      "rok": 2020,
-      "typ": "flagship",
-      "geekbench6_single": 1950,
-      "cena_kc": 4500,
-      "cena_typ": "bazar",
-      "baterie_mah": 2815,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
       "nazev": "Motorola Moto G06 8+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -1275,16 +1278,6 @@
       "podpora": "2-6 let aktualizací dle výrobce"
     },
     {
-      "nazev": "Xiaomi Redmi Note 12 8+128 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 440,
-      "cena_kc": 4590,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "podpora cca do 2027"
-    },
-    {
       "nazev": "vivo Y19s 8+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -1293,6 +1286,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5500,
       "podpora": "2-6 let aktualizací dle výrobce"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 12 8+128 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 440,
+      "cena_kc": 4590,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2027"
     },
     {
       "nazev": "iPhone SE (2020) 256 GB",
@@ -1355,6 +1358,16 @@
       "podpora": "2 verze Androidu, bezpečnost do 2026"
     },
     {
+      "nazev": "realme C67 8+256 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 4790,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
       "nazev": "Redmi 15C 8+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -1395,16 +1408,6 @@
       "podpora": "4 verze Androidu, bezpečnost cca do 2031"
     },
     {
-      "nazev": "realme C67 8+256 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 460,
-      "cena_kc": 4790,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu"
-    },
-    {
       "nazev": "Samsung Galaxy S22",
       "rok": 2022,
       "typ": "flagship",
@@ -1423,6 +1426,26 @@
       "cena_typ": "bazar",
       "baterie_mah": 2800,
       "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "iPhone X 256 GB",
+      "rok": 2017,
+      "typ": "flagship",
+      "geekbench6_single": 1080,
+      "cena_kc": 4990,
+      "cena_typ": "bazar",
+      "baterie_mah": 2716,
+      "podpora": "iOS 16, konec podpory"
+    },
+    {
+      "nazev": "iPhone XR 256 GB",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1300,
+      "cena_kc": 4990,
+      "cena_typ": "bazar",
+      "baterie_mah": 2942,
+      "podpora": "iOS 18, konec podpory"
     },
     {
       "nazev": "POCO C75 12+256 GB",
@@ -1455,26 +1478,6 @@
       "podpora": "podpora cca do 2030"
     },
     {
-      "nazev": "iPhone X 256 GB",
-      "rok": 2017,
-      "typ": "flagship",
-      "geekbench6_single": 1080,
-      "cena_kc": 4990,
-      "cena_typ": "bazar",
-      "baterie_mah": 2716,
-      "podpora": "iOS 16, konec podpory"
-    },
-    {
-      "nazev": "iPhone XR 256 GB",
-      "rok": 2018,
-      "typ": "flagship",
-      "geekbench6_single": 1300,
-      "cena_kc": 4990,
-      "cena_typ": "bazar",
-      "baterie_mah": 2942,
-      "podpora": "iOS 18, konec podpory"
-    },
-    {
       "nazev": "Motorola Moto G55 5G",
       "rok": 2024,
       "typ": "budget",
@@ -1499,6 +1502,16 @@
       "rok": 2024,
       "typ": "budget",
       "geekbench6_single": 730,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "realme 12 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 735,
       "cena_kc": 5000,
       "cena_typ": "novy",
       "baterie_mah": 5000,
@@ -1543,16 +1556,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "podpora cca do 2028"
-    },
-    {
-      "nazev": "realme 12 5G",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 735,
-      "cena_kc": 5000,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Honor X7c 8+128 GB",
@@ -1675,16 +1678,6 @@
       "podpora": "2-6 let aktualizací dle výrobce"
     },
     {
-      "nazev": "Xiaomi Redmi Note 13 4G 8+128 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 440,
-      "cena_kc": 5090,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "podpora cca do 2028"
-    },
-    {
       "nazev": "vivo Y29 8+128 GB",
       "rok": 2024,
       "typ": "budget",
@@ -1693,6 +1686,16 @@
       "cena_typ": "novy",
       "baterie_mah": 6500,
       "podpora": "2-6 let aktualizací dle výrobce"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 4G 8+128 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 440,
+      "cena_kc": 5090,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
     },
     {
       "nazev": "Motorola Moto G05 12+256 GB",
@@ -1835,6 +1838,16 @@
       "podpora": "podpora do 2028"
     },
     {
+      "nazev": "iPhone XS 256 GB",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1306,
+      "cena_kc": 5490,
+      "cena_typ": "bazar",
+      "baterie_mah": 2658,
+      "podpora": "iOS 18, konec podpory"
+    },
+    {
       "nazev": "Motorola Moto G06 12+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -1883,16 +1896,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 3400,
       "podpora": "Android 12, konec podpory"
-    },
-    {
-      "nazev": "iPhone XS 256 GB",
-      "rok": 2018,
-      "typ": "flagship",
-      "geekbench6_single": 1306,
-      "cena_kc": 5490,
-      "cena_typ": "bazar",
-      "baterie_mah": 2658,
-      "podpora": "iOS 18, konec podpory"
     },
     {
       "nazev": "vivo Y19s 12+256 GB",
@@ -1945,6 +1948,26 @@
       "podpora": "2 verze Androidu, bezpečnost 3 roky"
     },
     {
+      "nazev": "iPhone 13 mini",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2406,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iQOO Z9",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1170,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
       "nazev": "Motorola Moto G84 5G",
       "rok": 2023,
       "typ": "budget",
@@ -1963,6 +1986,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "realme 13 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 780,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Samsung Galaxy A34 5G",
@@ -1985,36 +2018,6 @@
       "podpora": "Android 14, podpora u konce"
     },
     {
-      "nazev": "iPhone 13 mini",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 2150,
-      "cena_kc": 5500,
-      "cena_typ": "bazar",
-      "baterie_mah": 2406,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
-      "nazev": "iQOO Z9",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 1170,
-      "cena_kc": 5500,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
-    },
-    {
-      "nazev": "realme 13 5G",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 780,
-      "cena_kc": 5500,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
-    },
-    {
       "nazev": "Motorola Moto G55 5G 8+128 GB",
       "rok": 2024,
       "typ": "budget",
@@ -2029,6 +2032,16 @@
       "rok": 2024,
       "typ": "budget",
       "geekbench6_single": 730,
+      "cena_kc": 5590,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "realme 12 5G 8+128 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 735,
       "cena_kc": 5590,
       "cena_typ": "novy",
       "baterie_mah": 5000,
@@ -2063,16 +2076,6 @@
       "cena_typ": "novy",
       "baterie_mah": 6000,
       "podpora": "podpora cca do 2030"
-    },
-    {
-      "nazev": "realme 12 5G 8+128 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 735,
-      "cena_kc": 5590,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Infinix Hot 40 Pro 12+256 GB",
@@ -2115,6 +2118,16 @@
       "podpora": "2 verze Androidu, bezpečnost do 2026"
     },
     {
+      "nazev": "realme C67 12+256 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 5690,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
       "nazev": "Redmi 15C 12+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -2143,16 +2156,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5500,
       "podpora": "4 verze Androidu, bezpečnost cca do 2031"
-    },
-    {
-      "nazev": "realme C67 12+256 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 460,
-      "cena_kc": 5690,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu"
     },
     {
       "nazev": "Honor X7c 8+256 GB",
@@ -2275,6 +2278,16 @@
       "podpora": "Android 13, konec podpory"
     },
     {
+      "nazev": "vivo Y29 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 5790,
+      "cena_typ": "novy",
+      "baterie_mah": 6500,
+      "podpora": "2-6 let aktualizací dle výrobce"
+    },
+    {
       "nazev": "Xiaomi Mi 10 12+512 GB",
       "rok": 2020,
       "typ": "flagship",
@@ -2295,16 +2308,6 @@
       "podpora": "podpora cca do 2028"
     },
     {
-      "nazev": "vivo Y29 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 460,
-      "cena_kc": 5790,
-      "cena_typ": "novy",
-      "baterie_mah": 6500,
-      "podpora": "2-6 let aktualizací dle výrobce"
-    },
-    {
       "nazev": "Google Pixel 5 12+512 GB",
       "rok": 2020,
       "typ": "flagship",
@@ -2323,6 +2326,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 4200,
       "podpora": "EMUI 12, Google služby ano, konec podpory"
+    },
+    {
+      "nazev": "iPhone SE (2022) 256 GB",
+      "rok": 2022,
+      "typ": "budget",
+      "geekbench6_single": 2050,
+      "cena_kc": 5990,
+      "cena_typ": "bazar",
+      "baterie_mah": 2018,
+      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "LG G8X ThinQ 12+512 GB",
@@ -2393,16 +2406,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "2-6 let aktualizací dle výrobce"
-    },
-    {
-      "nazev": "iPhone SE (2022) 256 GB",
-      "rok": 2022,
-      "typ": "budget",
-      "geekbench6_single": 2050,
-      "cena_kc": 5990,
-      "cena_typ": "bazar",
-      "baterie_mah": 2018,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Tecno Camon 40",
@@ -2505,26 +2508,6 @@
       "podpora": "2 verze Androidu, bezpečnost 3 roky"
     },
     {
-      "nazev": "Motorola Moto G84 5G 8+128 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 6090,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
-    },
-    {
-      "nazev": "Samsung Galaxy A34 5G 8+128 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 1050,
-      "cena_kc": 6090,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "4 verze Androidu, bezpečnost 5 let"
-    },
-    {
       "nazev": "iQOO Z9 8+128 GB",
       "rok": 2024,
       "typ": "budget",
@@ -2535,6 +2518,16 @@
       "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
+      "nazev": "Motorola Moto G84 5G 8+128 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 6090,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
+    },
+    {
       "nazev": "realme 13 5G 8+128 GB",
       "rok": 2024,
       "typ": "budget",
@@ -2543,6 +2536,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy A34 5G 8+128 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1050,
+      "cena_kc": 6090,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
     },
     {
       "nazev": "POCO M6 12+256 GB",
@@ -2635,6 +2638,16 @@
       "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
+      "nazev": "realme 12 5G 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 735,
+      "cena_kc": 6290,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
       "nazev": "Samsung Galaxy A17 5G 8+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -2675,16 +2688,6 @@
       "podpora": "podpora cca do 2030"
     },
     {
-      "nazev": "realme 12 5G 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 735,
-      "cena_kc": 6290,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
-    },
-    {
       "nazev": "Google Pixel 7a 12+256 GB",
       "rok": 2023,
       "typ": "budget",
@@ -2705,26 +2708,6 @@
       "podpora": "podpora do 2026"
     },
     {
-      "nazev": "OnePlus 9 12+512 GB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 1540,
-      "cena_kc": 6490,
-      "cena_typ": "bazar",
-      "baterie_mah": 4500,
-      "podpora": "Android 14, konec podpory"
-    },
-    {
-      "nazev": "Samsung Galaxy S21 FE 12+512 GB",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 1450,
-      "cena_kc": 6490,
-      "cena_typ": "bazar",
-      "baterie_mah": 4500,
-      "podpora": "Android 15, podpora končí"
-    },
-    {
       "nazev": "iPhone 11 256 GB",
       "rok": 2019,
       "typ": "flagship",
@@ -2743,6 +2726,36 @@
       "cena_typ": "bazar",
       "baterie_mah": 2227,
       "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone SE (2022) Vapor Edition 256 GB",
+      "rok": 2022,
+      "typ": "budget",
+      "geekbench6_single": 2080,
+      "cena_kc": 6490,
+      "cena_typ": "novy",
+      "baterie_mah": 2018,
+      "podpora": "iOS aktualizace do cca 2029; budget s lepším chlazením"
+    },
+    {
+      "nazev": "OnePlus 9 12+512 GB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1540,
+      "cena_kc": 6490,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy S21 FE 12+512 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 6490,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 15, podpora končí"
     },
     {
       "nazev": "Motorola Moto G56 5G",
@@ -2775,6 +2788,16 @@
       "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
+      "nazev": "iPhone 13",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 6500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3240,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "Nothing CMF Phone 2 Pro",
       "rok": 2025,
       "typ": "budget",
@@ -2793,6 +2816,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5100,
       "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "realme 12 Pro 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Samsung Galaxy A25 5G",
@@ -2853,26 +2886,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5110,
       "podpora": "podpora cca do 2029"
-    },
-    {
-      "nazev": "iPhone 13",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 2150,
-      "cena_kc": 6500,
-      "cena_typ": "bazar",
-      "baterie_mah": 3240,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
-      "nazev": "realme 12 Pro 5G",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 6500,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Motorola Edge 50 Fusion 8+128 GB",
@@ -3015,16 +3028,6 @@
       "podpora": "2-6 let aktualizací dle výrobce"
     },
     {
-      "nazev": "Xiaomi Redmi Note 13 4G 12+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 440,
-      "cena_kc": 6690,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "podpora cca do 2028"
-    },
-    {
       "nazev": "vivo Y29 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -3033,6 +3036,16 @@
       "cena_typ": "novy",
       "baterie_mah": 6500,
       "podpora": "2-6 let aktualizací dle výrobce"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 4G 12+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 440,
+      "cena_kc": 6690,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
     },
     {
       "nazev": "Honor 200 Lite 8+256 GB",
@@ -3055,6 +3068,16 @@
       "podpora": "2 verze Androidu, bezpečnost 3 roky"
     },
     {
+      "nazev": "iQOO Z9 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1170,
+      "cena_kc": 6790,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
       "nazev": "Motorola Moto G84 5G 8+256 GB",
       "rok": 2023,
       "typ": "budget",
@@ -3063,6 +3086,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
+    },
+    {
+      "nazev": "realme 13 5G 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 780,
+      "cena_kc": 6790,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Samsung Galaxy A34 5G 8+256 GB",
@@ -3083,26 +3116,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4000,
       "podpora": "Android 15, podpora končí"
-    },
-    {
-      "nazev": "iQOO Z9 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 1170,
-      "cena_kc": 6790,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
-    },
-    {
-      "nazev": "realme 13 5G 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 780,
-      "cena_kc": 6790,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Google Pixel 4 16+512 GB",
@@ -3215,6 +3228,16 @@
       "podpora": "podpora cca do 2029"
     },
     {
+      "nazev": "realme 14 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1150,
+      "cena_kc": 7000,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
       "nazev": "Samsung Galaxy S21 Ultra",
       "rok": 2021,
       "typ": "flagship",
@@ -3275,16 +3298,6 @@
       "podpora": "podpora cca do 2028"
     },
     {
-      "nazev": "realme 14 5G",
-      "rok": 2025,
-      "typ": "budget",
-      "geekbench6_single": 1150,
-      "cena_kc": 7000,
-      "cena_typ": "novy",
-      "baterie_mah": 6000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
-    },
-    {
       "nazev": "Honor Magic6 Lite 8+128 GB",
       "rok": 2024,
       "typ": "budget",
@@ -3333,6 +3346,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5100,
       "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "realme 12 Pro 5G 8+128 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 7090,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Samsung Galaxy A25 5G 8+128 GB",
@@ -3395,16 +3418,6 @@
       "podpora": "podpora cca do 2029"
     },
     {
-      "nazev": "realme 12 Pro 5G 8+128 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 7090,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
-    },
-    {
       "nazev": "Motorola Moto G55 5G 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -3419,6 +3432,16 @@
       "rok": 2024,
       "typ": "budget",
       "geekbench6_single": 730,
+      "cena_kc": 7190,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "realme 12 5G 12+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 735,
       "cena_kc": 7190,
       "cena_typ": "novy",
       "baterie_mah": 5000,
@@ -3463,16 +3486,6 @@
       "cena_typ": "novy",
       "baterie_mah": 6000,
       "podpora": "podpora cca do 2030"
-    },
-    {
-      "nazev": "realme 12 5G 12+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 735,
-      "cena_kc": 7190,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
     },
     {
       "nazev": "Samsung Galaxy S23",
@@ -3555,6 +3568,16 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iPhone 12 256 GB",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 7490,
+      "cena_typ": "bazar",
+      "baterie_mah": 2815,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "LG V60 ThinQ 12+512 GB",
       "rok": 2020,
       "typ": "flagship",
@@ -3603,16 +3626,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4500,
       "podpora": "Android 13, konec podpory"
-    },
-    {
-      "nazev": "iPhone 12 256 GB",
-      "rok": 2020,
-      "typ": "flagship",
-      "geekbench6_single": 1950,
-      "cena_kc": 7490,
-      "cena_typ": "bazar",
-      "baterie_mah": 2815,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Honor 400 Lite",
@@ -3695,16 +3708,6 @@
       "podpora": "podpora cca do 2029"
     },
     {
-      "nazev": "Xiaomi Redmi Note 13 Pro 5G 8+128 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 1010,
-      "cena_kc": 7590,
-      "cena_typ": "novy",
-      "baterie_mah": 5100,
-      "podpora": "podpora cca do 2028"
-    },
-    {
       "nazev": "realme 14 5G 8+128 GB",
       "rok": 2025,
       "typ": "budget",
@@ -3713,6 +3716,16 @@
       "cena_typ": "novy",
       "baterie_mah": 6000,
       "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 Pro 5G 8+128 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1010,
+      "cena_kc": 7590,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "podpora cca do 2028"
     },
     {
       "nazev": "Honor 200 Lite 12+256 GB",
@@ -3735,26 +3748,6 @@
       "podpora": "2 verze Androidu, bezpečnost 3 roky"
     },
     {
-      "nazev": "Motorola Moto G84 5G 12+256 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 7690,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
-    },
-    {
-      "nazev": "Samsung Galaxy A34 5G 12+256 GB",
-      "rok": 2023,
-      "typ": "budget",
-      "geekbench6_single": 1050,
-      "cena_kc": 7690,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "4 verze Androidu, bezpečnost 5 let"
-    },
-    {
       "nazev": "iQOO Z9 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -3765,6 +3758,16 @@
       "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
+      "nazev": "Motorola Moto G84 5G 12+256 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 7690,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
+    },
+    {
       "nazev": "realme 13 5G 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -3773,6 +3776,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy A34 5G 12+256 GB",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1050,
+      "cena_kc": 7690,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
     },
     {
       "nazev": "Honor Magic6 Lite 8+256 GB",
@@ -3833,6 +3846,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5100,
       "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "realme 12 Pro 5G 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 7790,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Samsung Galaxy A25 5G 8+256 GB",
@@ -3933,16 +3956,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5110,
       "podpora": "podpora cca do 2029"
-    },
-    {
-      "nazev": "realme 12 Pro 5G 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 7790,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Google Pixel 5 16+512 GB",
@@ -4075,6 +4088,16 @@
       "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
     },
     {
+      "nazev": "iPhone 14",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 8000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3279,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "Motorola Edge 50",
       "rok": 2024,
       "typ": "budget",
@@ -4145,16 +4168,6 @@
       "podpora": "podpora cca do 2029"
     },
     {
-      "nazev": "iPhone 14",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 8000,
-      "cena_typ": "bazar",
-      "baterie_mah": 3279,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
       "nazev": "Honor 400 Lite 8+128 GB",
       "rok": 2025,
       "typ": "budget",
@@ -4203,6 +4216,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "bezpečnost cca do 2028"
+    },
+    {
+      "nazev": "iPhone SE (2020) 512 GB",
+      "rok": 2020,
+      "typ": "budget",
+      "geekbench6_single": 1650,
+      "cena_kc": 8190,
+      "cena_typ": "bazar",
+      "baterie_mah": 1821,
+      "podpora": "iOS 26, podpora se blíží ke konci"
     },
     {
       "nazev": "Motorola Edge 50 Fusion 12+256 GB",
@@ -4275,16 +4298,6 @@
       "podpora": "Android 14, podpora u konce"
     },
     {
-      "nazev": "iPhone SE (2020) 512 GB",
-      "rok": 2020,
-      "typ": "budget",
-      "geekbench6_single": 1650,
-      "cena_kc": 8190,
-      "cena_typ": "bazar",
-      "baterie_mah": 1821,
-      "podpora": "iOS 26, podpora se blíží ke konci"
-    },
-    {
       "nazev": "Motorola Edge 60 Fusion 8+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -4315,16 +4328,6 @@
       "podpora": "podpora cca do 2029"
     },
     {
-      "nazev": "Xiaomi Redmi Note 13 Pro 5G 8+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 1010,
-      "cena_kc": 8290,
-      "cena_typ": "novy",
-      "baterie_mah": 5100,
-      "podpora": "podpora cca do 2028"
-    },
-    {
       "nazev": "realme 14 5G 8+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -4333,6 +4336,16 @@
       "cena_typ": "novy",
       "baterie_mah": 6000,
       "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 Pro 5G 8+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1010,
+      "cena_kc": 8290,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "podpora cca do 2028"
     },
     {
       "nazev": "Google Pixel 6 16+512 GB",
@@ -4363,6 +4376,36 @@
       "cena_typ": "bazar",
       "baterie_mah": 4360,
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
+    },
+    {
+      "nazev": "iPhone 11 Pro 512 GB",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 8490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3046,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "iPhone 13 mini 256 GB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 8490,
+      "cena_typ": "bazar",
+      "baterie_mah": 2406,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone 8 512 GB",
+      "rok": 2017,
+      "typ": "flagship",
+      "geekbench6_single": 1090,
+      "cena_kc": 8490,
+      "cena_typ": "bazar",
+      "baterie_mah": 1821,
+      "podpora": "iOS 16, konec podpory"
     },
     {
       "nazev": "OnePlus 10 Pro 12+512 GB",
@@ -4403,36 +4446,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "Android 14, podpora u konce"
-    },
-    {
-      "nazev": "iPhone 11 Pro 512 GB",
-      "rok": 2019,
-      "typ": "flagship",
-      "geekbench6_single": 1600,
-      "cena_kc": 8490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3046,
-      "podpora": "iOS 26, podpora se blíží ke konci"
-    },
-    {
-      "nazev": "iPhone 13 mini 256 GB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 2150,
-      "cena_kc": 8490,
-      "cena_typ": "bazar",
-      "baterie_mah": 2406,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
-      "nazev": "iPhone 8 512 GB",
-      "rok": 2017,
-      "typ": "flagship",
-      "geekbench6_single": 1090,
-      "cena_kc": 8490,
-      "cena_typ": "bazar",
-      "baterie_mah": 1821,
-      "podpora": "iOS 16, konec podpory"
     },
     {
       "nazev": "Honor X9c",
@@ -4625,6 +4638,16 @@
       "podpora": "podpora cca do 2028"
     },
     {
+      "nazev": "realme 12 Pro 5G 12+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 8690,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
       "nazev": "Samsung Galaxy A25 5G 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -4693,16 +4716,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5110,
       "podpora": "podpora cca do 2029"
-    },
-    {
-      "nazev": "realme 12 Pro 5G 12+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 915,
-      "cena_kc": 8690,
-      "cena_typ": "novy",
-      "baterie_mah": 5000,
-      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
     },
     {
       "nazev": "Honor 400 Lite 8+256 GB",
@@ -4795,6 +4808,26 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iPhone X 512 GB",
+      "rok": 2017,
+      "typ": "flagship",
+      "geekbench6_single": 1080,
+      "cena_kc": 8990,
+      "cena_typ": "bazar",
+      "baterie_mah": 2716,
+      "podpora": "iOS 16, konec podpory"
+    },
+    {
+      "nazev": "iPhone XR 512 GB",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1300,
+      "cena_kc": 8990,
+      "cena_typ": "bazar",
+      "baterie_mah": 2942,
+      "podpora": "iOS 18, konec podpory"
+    },
+    {
       "nazev": "OnePlus 11 12+512 GB",
       "rok": 2023,
       "typ": "flagship",
@@ -4833,26 +4866,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4500,
       "podpora": "Android 15, podpora končí"
-    },
-    {
-      "nazev": "iPhone X 512 GB",
-      "rok": 2017,
-      "typ": "flagship",
-      "geekbench6_single": 1080,
-      "cena_kc": 8990,
-      "cena_typ": "bazar",
-      "baterie_mah": 2716,
-      "podpora": "iOS 16, konec podpory"
-    },
-    {
-      "nazev": "iPhone XR 512 GB",
-      "rok": 2018,
-      "typ": "flagship",
-      "geekbench6_single": 1300,
-      "cena_kc": 8990,
-      "cena_typ": "bazar",
-      "baterie_mah": 2942,
-      "podpora": "iOS 18, konec podpory"
     },
     {
       "nazev": "Motorola Edge 60",
@@ -4895,6 +4908,16 @@
       "podpora": "7 let podpory, do 2031"
     },
     {
+      "nazev": "iQOO 11",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 9000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
       "nazev": "Nothing Phone (2a)",
       "rok": 2024,
       "typ": "budget",
@@ -4913,16 +4936,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "4 verze Androidu, bezpečnost 5 let"
-    },
-    {
-      "nazev": "iQOO 11",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2000,
-      "cena_kc": 9000,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
     },
     {
       "nazev": "Honor X9c 8+128 GB",
@@ -4995,16 +5008,6 @@
       "podpora": "podpora cca do 2029"
     },
     {
-      "nazev": "Xiaomi Redmi Note 13 Pro 5G 12+256 GB",
-      "rok": 2024,
-      "typ": "budget",
-      "geekbench6_single": 1010,
-      "cena_kc": 9190,
-      "cena_typ": "novy",
-      "baterie_mah": 5100,
-      "podpora": "podpora cca do 2028"
-    },
-    {
       "nazev": "realme 14 5G 12+256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -5013,6 +5016,16 @@
       "cena_typ": "novy",
       "baterie_mah": 6000,
       "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 Pro 5G 12+256 GB",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1010,
+      "cena_kc": 9190,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "podpora cca do 2028"
     },
     {
       "nazev": "POCO X7 Pro",
@@ -5135,26 +5148,6 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
-      "nazev": "LG V60 ThinQ 16+512 GB",
-      "rok": 2020,
-      "typ": "flagship",
-      "geekbench6_single": 1130,
-      "cena_kc": 9490,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "Android 13, konec podpory"
-    },
-    {
-      "nazev": "Sony Xperia 1 III 16+512 GB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 1530,
-      "cena_kc": 9490,
-      "cena_typ": "bazar",
-      "baterie_mah": 4500,
-      "podpora": "Android 13, konec podpory"
-    },
-    {
       "nazev": "iPhone 13 256 GB",
       "rok": 2021,
       "typ": "flagship",
@@ -5175,6 +5168,16 @@
       "podpora": "iOS 26, podpora běží"
     },
     {
+      "nazev": "iPhone SE (2022) Binned Chip Edition 512 GB",
+      "rok": 2022,
+      "typ": "budget",
+      "geekbench6_single": 2120,
+      "cena_kc": 9490,
+      "cena_typ": "novy",
+      "baterie_mah": 2018,
+      "podpora": "iOS aktualizace do cca 2029; PŘEDRAŽENÝ BUDGET: pár bodů navíc za tisíce"
+    },
+    {
       "nazev": "iPhone XS 512 GB",
       "rok": 2018,
       "typ": "flagship",
@@ -5183,6 +5186,26 @@
       "cena_typ": "bazar",
       "baterie_mah": 2658,
       "podpora": "iOS 18, konec podpory"
+    },
+    {
+      "nazev": "LG V60 ThinQ 16+512 GB",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1130,
+      "cena_kc": 9490,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Sony Xperia 1 III 16+512 GB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1530,
+      "cena_kc": 9490,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 13, konec podpory"
     },
     {
       "nazev": "Samsung Galaxy A37 5G",
@@ -5205,6 +5228,16 @@
       "podpora": "2 verze Androidu, bezpečnost 3 roky"
     },
     {
+      "nazev": "iPhone 15",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2550,
+      "cena_kc": 9500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3349,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "Nothing Phone (3a)",
       "rok": 2025,
       "typ": "budget",
@@ -5223,16 +5256,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "4 verze Androidu, bezpečnost do cca 2028"
-    },
-    {
-      "nazev": "iPhone 15",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2550,
-      "cena_kc": 9500,
-      "cena_typ": "bazar",
-      "baterie_mah": 3349,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Google Pixel 8a 8+128 GB",
@@ -5775,6 +5798,26 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iPhone 11 512 GB",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1707,
+      "cena_kc": 10490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3110,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "iPhone 12 mini 512 GB",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 10490,
+      "cena_typ": "bazar",
+      "baterie_mah": 2227,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "OnePlus 10 Pro 16+512 GB",
       "rok": 2022,
       "typ": "flagship",
@@ -5815,26 +5858,6 @@
       "podpora": "Android 14, podpora u konce"
     },
     {
-      "nazev": "iPhone 11 512 GB",
-      "rok": 2019,
-      "typ": "flagship",
-      "geekbench6_single": 1707,
-      "cena_kc": 10490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3110,
-      "podpora": "iOS 26, podpora se blíží ke konci"
-    },
-    {
-      "nazev": "iPhone 12 mini 512 GB",
-      "rok": 2020,
-      "typ": "flagship",
-      "geekbench6_single": 1950,
-      "cena_kc": 10490,
-      "cena_typ": "bazar",
-      "baterie_mah": 2227,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
       "nazev": "Nothing Phone 4a",
       "rok": 2026,
       "typ": "budget",
@@ -5845,16 +5868,6 @@
       "podpora": "2-6 let aktualizací dle výrobce"
     },
     {
-      "nazev": "Samsung Galaxy S24",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2050,
-      "cena_kc": 10500,
-      "cena_typ": "bazar",
-      "baterie_mah": 4000,
-      "podpora": "7 let podpory, do 2031"
-    },
-    {
       "nazev": "iPhone 14 Pro",
       "rok": 2022,
       "typ": "flagship",
@@ -5863,6 +5876,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 3200,
       "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Samsung Galaxy S24",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2050,
+      "cena_kc": 10500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "7 let podpory, do 2031"
     },
     {
       "nazev": "Infinix GT 30 Pro 8+128 GB",
@@ -6005,6 +6028,16 @@
       "podpora": "7 let podpory, do 2030"
     },
     {
+      "nazev": "iPhone 14 256 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 10990,
+      "cena_typ": "bazar",
+      "baterie_mah": 3279,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "OnePlus 11 16+512 GB",
       "rok": 2023,
       "typ": "flagship",
@@ -6023,16 +6056,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "2 verze Androidu, podpora skončila"
-    },
-    {
-      "nazev": "iPhone 14 256 GB",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 10990,
-      "cena_typ": "bazar",
-      "baterie_mah": 3279,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Honor 400",
@@ -6235,16 +6258,6 @@
       "podpora": "7 let podpory, do 2030"
     },
     {
-      "nazev": "POCO F7 8+256 GB",
-      "rok": 2025,
-      "typ": "budget",
-      "geekbench6_single": 1900,
-      "cena_kc": 11490,
-      "cena_typ": "novy",
-      "baterie_mah": 6500,
-      "podpora": "podpora cca do 2029"
-    },
-    {
       "nazev": "iPhone 12 512 GB",
       "rok": 2020,
       "typ": "flagship",
@@ -6253,6 +6266,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 2815,
       "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "POCO F7 8+256 GB",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1900,
+      "cena_kc": 11490,
+      "cena_typ": "novy",
+      "baterie_mah": 6500,
+      "podpora": "podpora cca do 2029"
     },
     {
       "nazev": "Nothing Phone (3a) Pro",
@@ -6375,6 +6398,16 @@
       "podpora": "Android 13, konec podpory"
     },
     {
+      "nazev": "iQOO 11 12+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 11990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
       "nazev": "Motorola Edge 30 Ultra 16+512 GB",
       "rok": 2022,
       "typ": "flagship",
@@ -6483,16 +6516,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4500,
       "podpora": "bezpečnost do cca 2028"
-    },
-    {
-      "nazev": "iQOO 11 12+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2000,
-      "cena_kc": 11990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
     },
     {
       "nazev": "OPPO Reno13 5G",
@@ -6645,6 +6668,36 @@
       "podpora": "podpora cca do 2029"
     },
     {
+      "nazev": "iPhone 13 mini 512 GB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 12490,
+      "cena_typ": "bazar",
+      "baterie_mah": 2406,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone 15 256 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2550,
+      "cena_kc": 12490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3349,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone 15 Pro Vapor Chamber Edition 256 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2720,
+      "cena_kc": 12490,
+      "cena_typ": "novy",
+      "baterie_mah": 3274,
+      "podpora": "iOS aktualizace do cca 2030; speciální chlazení, malý nárůst skóre za příplatek"
+    },
+    {
       "nazev": "Nokia 9 PureView 16+1 TB",
       "rok": 2019,
       "typ": "flagship",
@@ -6663,6 +6716,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 4300,
       "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "POCO F7 Turbo OC 12+512 GB",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 2200,
+      "cena_kc": 12490,
+      "cena_typ": "novy",
+      "baterie_mah": 6500,
+      "podpora": "3 aktualizace Androidu; budget killer s přetaktovaným čipem"
     },
     {
       "nazev": "Samsung Galaxy S10 16+1 TB",
@@ -6693,26 +6756,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5500,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 13 mini 512 GB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 2150,
-      "cena_kc": 12490,
-      "cena_typ": "bazar",
-      "baterie_mah": 2406,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
-      "nazev": "iPhone 15 256 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2550,
-      "cena_kc": 12490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3349,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Samsung Galaxy A57 5G",
@@ -7075,16 +7118,6 @@
       "podpora": "Android 12, konec podpory"
     },
     {
-      "nazev": "Xiaomi Mi 11 16+1 TB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 1550,
-      "cena_kc": 13190,
-      "cena_typ": "bazar",
-      "baterie_mah": 4600,
-      "podpora": "Android 14, podpora u konce"
-    },
-    {
       "nazev": "vivo V40 5G 12+256 GB",
       "rok": 2024,
       "typ": "budget",
@@ -7093,6 +7126,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5500,
       "podpora": "2-6 let aktualizací dle výrobce"
+    },
+    {
+      "nazev": "Xiaomi Mi 11 16+1 TB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1550,
+      "cena_kc": 13190,
+      "cena_typ": "bazar",
+      "baterie_mah": 4600,
+      "podpora": "Android 14, podpora u konce"
     },
     {
       "nazev": "OPPO Reno13 5G 8+256 GB",
@@ -7135,6 +7178,26 @@
       "podpora": "7 let podpory, do 2030"
     },
     {
+      "nazev": "iPhone 11 Pro 1 TB",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 13490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3046,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "iPhone 13 512 GB",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 13490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3240,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "OnePlus 9 16+1 TB",
       "rok": 2021,
       "typ": "flagship",
@@ -7163,26 +7226,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4000,
       "podpora": "7 let podpory, do 2031"
-    },
-    {
-      "nazev": "iPhone 11 Pro 1 TB",
-      "rok": 2019,
-      "typ": "flagship",
-      "geekbench6_single": 1600,
-      "cena_kc": 13490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3046,
-      "podpora": "iOS 26, podpora se blíží ke konci"
-    },
-    {
-      "nazev": "iPhone 13 512 GB",
-      "rok": 2021,
-      "typ": "flagship",
-      "geekbench6_single": 2150,
-      "cena_kc": 13490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3240,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Fairphone 6",
@@ -7295,6 +7338,26 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iQOO 11 16+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 13990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "iQOO 12",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 13990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "OnePlus 13R",
       "rok": 2025,
       "typ": "flagship",
@@ -7383,26 +7446,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4500,
       "podpora": "Android 15, podpora končí"
-    },
-    {
-      "nazev": "iQOO 11 16+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2000,
-      "cena_kc": 13990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
-    },
-    {
-      "nazev": "iQOO 12",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 13990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "vivo V60 5G",
@@ -7625,6 +7668,26 @@
       "podpora": "2 verze Androidu, bezpečnost cca do 2027"
     },
     {
+      "nazev": "iPhone 14 512 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 14990,
+      "cena_typ": "bazar",
+      "baterie_mah": 3279,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone 16e",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 3380,
+      "cena_kc": 14990,
+      "cena_typ": "novy",
+      "baterie_mah": 4005,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
       "nazev": "Nothing Phone (2) 12+512 GB",
       "rok": 2023,
       "typ": "flagship",
@@ -7723,26 +7786,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 4610,
       "podpora": "bezpečnost cca do 2029"
-    },
-    {
-      "nazev": "iPhone 14 512 GB",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 14990,
-      "cena_typ": "bazar",
-      "baterie_mah": 3279,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
-      "nazev": "iPhone 16e",
-      "rok": 2025,
-      "typ": "budget",
-      "geekbench6_single": 3380,
-      "cena_kc": 14990,
-      "cena_typ": "novy",
-      "baterie_mah": 4005,
-      "podpora": "iOS aktualizace do cca 2032"
     },
     {
       "nazev": "Realme 16 Pro+ 5G",
@@ -7845,6 +7888,16 @@
       "podpora": "EMUI 12, bez Google služeb, konec podpory"
     },
     {
+      "nazev": "iPhone 14 Pro 512 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2500,
+      "cena_kc": 15490,
+      "cena_typ": "bazar",
+      "baterie_mah": 3200,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
       "nazev": "OnePlus 10 Pro 16+1 TB",
       "rok": 2022,
       "typ": "flagship",
@@ -7883,16 +7936,6 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "Android 14, podpora u konce"
-    },
-    {
-      "nazev": "iPhone 14 Pro 512 GB",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 2500,
-      "cena_kc": 15490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3200,
-      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Realme 16 Pro+ 5G 8+128 GB",
@@ -8035,16 +8078,6 @@
       "podpora": "2 verze Androidu, podpora skončila"
     },
     {
-      "nazev": "Xiaomi 14 Pro",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2220,
-      "cena_kc": 15990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4880,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X100 Pro",
       "rok": 2023,
       "typ": "flagship",
@@ -8052,6 +8085,16 @@
       "cena_kc": 15990,
       "cena_typ": "bazar",
       "baterie_mah": 5400,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 14 Pro",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2220,
+      "cena_kc": 15990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4880,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -8112,6 +8155,26 @@
       "cena_kc": 16990,
       "cena_typ": "novy",
       "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 17e",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3650,
+      "cena_kc": 16990,
+      "cena_typ": "novy",
+      "baterie_mah": 4005,
+      "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
+      "nazev": "iQOO 12 12+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 16990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -8305,26 +8368,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 17e",
-      "rok": 2026,
-      "typ": "budget",
-      "geekbench6_single": 3650,
-      "cena_kc": 16990,
-      "cena_typ": "novy",
-      "baterie_mah": 4005,
-      "podpora": "iOS aktualizace do cca 2033"
-    },
-    {
-      "nazev": "iQOO 12 12+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 16990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "Realme 16 Pro+ 5G 12+256 GB",
       "rok": 2026,
       "typ": "budget",
@@ -8345,16 +8388,6 @@
       "podpora": "4 verze Androidu, bezpečnost do cca 2028"
     },
     {
-      "nazev": "Xiaomi 15T 16+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 1650,
-      "cena_kc": 17490,
-      "cena_typ": "novy",
-      "baterie_mah": 5500,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "iPhone 16e 256 GB",
       "rok": 2025,
       "typ": "budget",
@@ -8363,6 +8396,16 @@
       "cena_typ": "novy",
       "baterie_mah": 4005,
       "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "Xiaomi 15T 16+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1650,
+      "cena_kc": 17490,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "Samsung Galaxy S26 FE 8+128 GB",
@@ -8413,6 +8456,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iQOO 13",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 17990,
+      "cena_typ": "novy",
+      "baterie_mah": 6150,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "OnePlus 12 12+512 GB",
@@ -8525,16 +8578,6 @@
       "podpora": "2 verze Androidu, podpora skončila"
     },
     {
-      "nazev": "iQOO 13",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3050,
-      "cena_kc": 17990,
-      "cena_typ": "novy",
-      "baterie_mah": 6150,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "Samsung Galaxy S26 FE 8+256 GB",
       "rok": 2026,
       "typ": "budget",
@@ -8572,6 +8615,36 @@
       "cena_kc": 18990,
       "cena_typ": "bazar",
       "baterie_mah": 5600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 16",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3263,
+      "cena_kc": 18990,
+      "cena_typ": "novy",
+      "baterie_mah": 3561,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iQOO 11 16+1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 18990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "iQOO 12 16+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 18990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -8665,46 +8738,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "Xiaomi 14 Pro 12+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2220,
-      "cena_kc": 18990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4880,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3263,
-      "cena_kc": 18990,
-      "cena_typ": "novy",
-      "baterie_mah": 3561,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iQOO 11 16+1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2000,
-      "cena_kc": 18990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
-    },
-    {
-      "nazev": "iQOO 12 16+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 18990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X100 Pro 12+512 GB",
       "rok": 2023,
       "typ": "flagship",
@@ -8725,6 +8758,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "Xiaomi 14 Pro 12+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2220,
+      "cena_kc": 18990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4880,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Samsung Galaxy S26 FE 12+256 GB",
       "rok": 2026,
       "typ": "budget",
@@ -8733,26 +8776,6 @@
       "cena_typ": "novy",
       "baterie_mah": 4900,
       "podpora": "7 let aktualizací, do cca 2033"
-    },
-    {
-      "nazev": "Samsung Galaxy S23 Ultra 16+1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2000,
-      "cena_kc": 19490,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "4 verze Androidu, bezpečnost do cca 2028"
-    },
-    {
-      "nazev": "Samsung Galaxy S25 (Snapdragon, USA)",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3333,
-      "cena_kc": 19490,
-      "cena_typ": "novy",
-      "baterie_mah": 4000,
-      "podpora": "7 let aktualizací, do cca 2032"
     },
     {
       "nazev": "iPhone 15 Pro 512 GB",
@@ -8773,6 +8796,26 @@
       "cena_typ": "novy",
       "baterie_mah": 4005,
       "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
+      "nazev": "Samsung Galaxy S23 Ultra 16+1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 19490,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost do cca 2028"
+    },
+    {
+      "nazev": "Samsung Galaxy S25 (Snapdragon, USA)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3333,
+      "cena_kc": 19490,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "7 let aktualizací, do cca 2032"
     },
     {
       "nazev": "Asus ROG Phone 8 Pro",
@@ -8833,6 +8876,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 5200,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iPhone 17e Cooling Edition 256 GB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3680,
+      "cena_kc": 19990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÝ BUDGET: chlazení přidá jen pár bodů"
     },
     {
       "nazev": "Nothing Phone (3) 12+512 GB",
@@ -9005,16 +9058,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "Samsung Galaxy S24 16+1 TB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2050,
-      "cena_kc": 20490,
-      "cena_typ": "bazar",
-      "baterie_mah": 4000,
-      "podpora": "7 let podpory, do 2031"
-    },
-    {
       "nazev": "iPhone 14 Pro 1 TB",
       "rok": 2022,
       "typ": "flagship",
@@ -9023,6 +9066,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 3200,
       "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Samsung Galaxy S24 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2050,
+      "cena_kc": 20490,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "7 let podpory, do 2031"
     },
     {
       "nazev": "Asus ROG Phone 8 12+512 GB",
@@ -9073,6 +9126,36 @@
       "cena_typ": "bazar",
       "baterie_mah": 5000,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iPhone 16 Plus",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3270,
+      "cena_kc": 20990,
+      "cena_typ": "novy",
+      "baterie_mah": 4674,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 16e 512 GB",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 3380,
+      "cena_kc": 20990,
+      "cena_typ": "novy",
+      "baterie_mah": 4005,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "iQOO 13 12+512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 20990,
+      "cena_typ": "novy",
+      "baterie_mah": 6150,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "Motorola Edge 50 Ultra 16+512 GB",
@@ -9135,46 +9218,6 @@
       "podpora": "2 verze Androidu, podpora skončila"
     },
     {
-      "nazev": "Xiaomi 14 Pro 16+512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2220,
-      "cena_kc": 20990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4880,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16 Plus",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3270,
-      "cena_kc": 20990,
-      "cena_typ": "novy",
-      "baterie_mah": 4674,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iPhone 16e 512 GB",
-      "rok": 2025,
-      "typ": "budget",
-      "geekbench6_single": 3380,
-      "cena_kc": 20990,
-      "cena_typ": "novy",
-      "baterie_mah": 4005,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "iQOO 13 12+512 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3050,
-      "cena_kc": 20990,
-      "cena_typ": "novy",
-      "baterie_mah": 6150,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X100 Pro 16+512 GB",
       "rok": 2023,
       "typ": "flagship",
@@ -9185,6 +9228,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "Xiaomi 14 Pro 16+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2220,
+      "cena_kc": 20990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4880,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Honor 400 Pro 16+512 GB",
       "rok": 2025,
       "typ": "flagship",
@@ -9192,6 +9245,36 @@
       "cena_kc": 21990,
       "cena_typ": "novy",
       "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 15 Pro Max",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2910,
+      "cena_kc": 21990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4441,
+      "podpora": "iOS aktualizace do cca 2030"
+    },
+    {
+      "nazev": "iPhone 16 256 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3263,
+      "cena_kc": 21990,
+      "cena_typ": "novy",
+      "baterie_mah": 3561,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iQOO 15",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3650,
+      "cena_kc": 21990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -9305,56 +9388,6 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
-      "nazev": "Xiaomi 14 16+1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 21990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4610,
-      "podpora": "bezpečnost cca do 2029"
-    },
-    {
-      "nazev": "Xiaomi 15T Pro 16+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 2700,
-      "cena_kc": 21990,
-      "cena_typ": "novy",
-      "baterie_mah": 5500,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 15 Pro Max",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2910,
-      "cena_kc": 21990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4441,
-      "podpora": "iOS aktualizace do cca 2030"
-    },
-    {
-      "nazev": "iPhone 16 256 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3263,
-      "cena_kc": 21990,
-      "cena_typ": "novy",
-      "baterie_mah": 3561,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iQOO 15",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3650,
-      "cena_kc": 21990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X200 12+512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -9372,6 +9405,26 @@
       "cena_kc": 21990,
       "cena_typ": "novy",
       "baterie_mah": 6040,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 14 16+1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 21990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4610,
+      "podpora": "bezpečnost cca do 2029"
+    },
+    {
+      "nazev": "Xiaomi 15T Pro 16+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 2700,
+      "cena_kc": 21990,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -9473,6 +9526,36 @@
       "cena_typ": "bazar",
       "baterie_mah": 5200,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iPhone 17e 512 GB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3650,
+      "cena_kc": 22990,
+      "cena_typ": "novy",
+      "baterie_mah": 4005,
+      "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
+      "nazev": "iPhone 17e Binned Chip Edition 512 GB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3710,
+      "cena_kc": 22990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÝ BUDGET: vybraný čip"
+    },
+    {
+      "nazev": "iQOO 13 16+512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 22990,
+      "cena_typ": "novy",
+      "baterie_mah": 6150,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "Nubia Z70 Ultra 12+512 GB",
@@ -9625,6 +9708,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "vivo X200 Pro",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2750,
+      "cena_kc": 22990,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 14 Ultra 12+512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -9655,36 +9748,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 17e 512 GB",
-      "rok": 2026,
-      "typ": "budget",
-      "geekbench6_single": 3650,
-      "cena_kc": 22990,
-      "cena_typ": "novy",
-      "baterie_mah": 4005,
-      "podpora": "iOS aktualizace do cca 2033"
-    },
-    {
-      "nazev": "iQOO 13 16+512 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3050,
-      "cena_kc": 22990,
-      "cena_typ": "novy",
-      "baterie_mah": 6150,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "vivo X200 Pro",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2750,
-      "cena_kc": 22990,
-      "cena_typ": "novy",
-      "baterie_mah": 6000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "Google Pixel 9 16+1 TB",
       "rok": 2024,
       "typ": "flagship",
@@ -9695,16 +9758,6 @@
       "podpora": "7 let podpory, do 2031"
     },
     {
-      "nazev": "Samsung Galaxy S25+ (Snapdragon, USA)",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3307,
-      "cena_kc": 23490,
-      "cena_typ": "novy",
-      "baterie_mah": 4900,
-      "podpora": "7 let aktualizací, do cca 2032"
-    },
-    {
       "nazev": "iPhone 11 Pro 2 TB",
       "rok": 2019,
       "typ": "flagship",
@@ -9713,6 +9766,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 3046,
       "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "Samsung Galaxy S25+ (Snapdragon, USA)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3307,
+      "cena_kc": 23490,
+      "cena_typ": "novy",
+      "baterie_mah": 4900,
+      "podpora": "7 let aktualizací, do cca 2032"
     },
     {
       "nazev": "Google Pixel 11",
@@ -9732,6 +9795,36 @@
       "cena_kc": 23990,
       "cena_typ": "novy",
       "baterie_mah": 5850,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 16 Plus 256 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3270,
+      "cena_kc": 23990,
+      "cena_typ": "novy",
+      "baterie_mah": 4674,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 17",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3680,
+      "cena_kc": 23990,
+      "cena_typ": "novy",
+      "baterie_mah": 3692,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "iQOO 12 16+1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 23990,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -9825,36 +9918,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 16 Plus 256 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3270,
-      "cena_kc": 23990,
-      "cena_typ": "novy",
-      "baterie_mah": 4674,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iPhone 17",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3680,
-      "cena_kc": 23990,
-      "cena_typ": "novy",
-      "baterie_mah": 3692,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "iQOO 12 16+1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2200,
-      "cena_kc": 23990,
-      "cena_typ": "bazar",
-      "baterie_mah": 5000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X200 16+512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -9933,6 +9996,26 @@
       "cena_typ": "bazar",
       "baterie_mah": 5200,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iPhone 16 Pro",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3370,
+      "cena_kc": 24990,
+      "cena_typ": "bazar",
+      "baterie_mah": 3582,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iQOO 15 12+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3650,
+      "cena_kc": 24990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "Motorola Signature",
@@ -10075,6 +10158,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "vivo X300 12+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3400,
+      "cena_kc": 24990,
+      "cena_typ": "novy",
+      "baterie_mah": 6040,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 14 Ultra 16+512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -10102,36 +10195,6 @@
       "cena_kc": 24990,
       "cena_typ": "novy",
       "baterie_mah": 6100,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16 Pro",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3370,
-      "cena_kc": 24990,
-      "cena_typ": "bazar",
-      "baterie_mah": 3582,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iQOO 15 12+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3650,
-      "cena_kc": 24990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "vivo X300 12+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3400,
-      "cena_kc": 24990,
-      "cena_typ": "novy",
-      "baterie_mah": 6040,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -10183,6 +10246,26 @@
       "cena_typ": "novy",
       "baterie_mah": 5850,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 16 512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3263,
+      "cena_kc": 25990,
+      "cena_typ": "novy",
+      "baterie_mah": 3561,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 17e Titan Edition 512 GB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3740,
+      "cena_kc": 25990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÝ BUDGET: titanové tělo"
     },
     {
       "nazev": "Motorola Edge 50 Ultra 16+1 TB",
@@ -10255,36 +10338,6 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
-      "nazev": "Xiaomi 14 Pro 16+1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2220,
-      "cena_kc": 25990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4880,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "Xiaomi 17 12+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3600,
-      "cena_kc": 25990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16 512 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3263,
-      "cena_kc": 25990,
-      "cena_typ": "novy",
-      "baterie_mah": 3561,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
       "nazev": "vivo X100 Pro 16+1 TB",
       "rok": 2023,
       "typ": "flagship",
@@ -10302,6 +10355,26 @@
       "cena_kc": 25990,
       "cena_typ": "novy",
       "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 14 Pro 16+1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2220,
+      "cena_kc": 25990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4880,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 17 12+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3600,
+      "cena_kc": 25990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -10332,6 +10405,46 @@
       "cena_kc": 26990,
       "cena_typ": "novy",
       "baterie_mah": 6270,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 15 Pro Max 512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2910,
+      "cena_kc": 26990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4441,
+      "podpora": "iOS aktualizace do cca 2030"
+    },
+    {
+      "nazev": "iPhone 17 256 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3680,
+      "cena_kc": 26990,
+      "cena_typ": "novy",
+      "baterie_mah": 3692,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "iPhone Air",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3775,
+      "cena_kc": 26990,
+      "cena_typ": "novy",
+      "baterie_mah": 3149,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "iQOO 15 16+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3650,
+      "cena_kc": 26990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -10425,56 +10538,6 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
-      "nazev": "Xiaomi 15T Pro 16+1 TB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 2700,
-      "cena_kc": 26990,
-      "cena_typ": "novy",
-      "baterie_mah": 5500,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 15 Pro Max 512 GB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2910,
-      "cena_kc": 26990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4441,
-      "podpora": "iOS aktualizace do cca 2030"
-    },
-    {
-      "nazev": "iPhone 17 256 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3680,
-      "cena_kc": 26990,
-      "cena_typ": "novy",
-      "baterie_mah": 3692,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "iPhone Air",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3775,
-      "cena_kc": 26990,
-      "cena_typ": "novy",
-      "baterie_mah": 3149,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "iQOO 15 16+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3650,
-      "cena_kc": 26990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X300 16+512 GB",
       "rok": 2025,
       "typ": "flagship",
@@ -10492,6 +10555,16 @@
       "cena_kc": 26990,
       "cena_typ": "novy",
       "baterie_mah": 6510,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 15T Pro 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 2700,
+      "cena_kc": 26990,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -10565,6 +10638,36 @@
       "podpora": "bez Google služeb, záplaty dle regionu"
     },
     {
+      "nazev": "iPhone 16 Plus 512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3270,
+      "cena_kc": 27990,
+      "cena_typ": "novy",
+      "baterie_mah": 4674,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 16 Pro Max",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3385,
+      "cena_kc": 27990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4685,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iQOO 13 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 27990,
+      "cena_typ": "novy",
+      "baterie_mah": 6150,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Motorola Signature 12+512 GB",
       "rok": 2026,
       "typ": "flagship",
@@ -10635,6 +10738,16 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
+      "nazev": "vivo X200 Pro 16+512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2750,
+      "cena_kc": 27990,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 15 Pro 12+512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -10665,44 +10778,24 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 16 Plus 512 GB",
-      "rok": 2024,
+      "nazev": "RedMagic 11S Pro Binned Chip Edition 16+512 GB",
+      "rok": 2026,
       "typ": "flagship",
-      "geekbench6_single": 3270,
-      "cena_kc": 27990,
+      "geekbench6_single": 3815,
+      "cena_kc": 28490,
       "cena_typ": "novy",
-      "baterie_mah": 4674,
-      "podpora": "iOS aktualizace do cca 2031"
+      "baterie_mah": 7500,
+      "podpora": "2-3 aktualizace Androidu; PŘEDRAŽENÉ: vybraný čip, malý nárůst skóre za velký příplatek"
     },
     {
-      "nazev": "iPhone 16 Pro Max",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3385,
-      "cena_kc": 27990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4685,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iQOO 13 16+1 TB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3050,
-      "cena_kc": 27990,
+      "nazev": "Caviar iPhone 17e Carbon Edition 512 GB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3770,
+      "cena_kc": 28990,
       "cena_typ": "novy",
-      "baterie_mah": 6150,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "vivo X200 Pro 16+512 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2750,
-      "cena_kc": 27990,
-      "cena_typ": "novy",
-      "baterie_mah": 6000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: karbonová úprava"
     },
     {
       "nazev": "Google Pixel 10 Pro XL",
@@ -10795,16 +10888,6 @@
       "podpora": "7 let aktualizací, do cca 2033"
     },
     {
-      "nazev": "Xiaomi 15 Ultra",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3150,
-      "cena_kc": 28990,
-      "cena_typ": "novy",
-      "baterie_mah": 5410,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X200 16+1 TB",
       "rok": 2024,
       "typ": "flagship",
@@ -10812,6 +10895,16 @@
       "cena_kc": 28990,
       "cena_typ": "novy",
       "baterie_mah": 5800,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 15 Ultra",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3150,
+      "cena_kc": 28990,
+      "cena_typ": "novy",
+      "baterie_mah": 5410,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -10893,6 +10986,26 @@
       "cena_typ": "bazar",
       "baterie_mah": 5200,
       "podpora": "bez Google služeb, záplaty dle regionu"
+    },
+    {
+      "nazev": "iPhone 16 Pro 512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3370,
+      "cena_kc": 29990,
+      "cena_typ": "bazar",
+      "baterie_mah": 3582,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone Air 256 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3775,
+      "cena_kc": 29990,
+      "cena_typ": "novy",
+      "baterie_mah": 3149,
+      "podpora": "iOS aktualizace do cca 2032"
     },
     {
       "nazev": "Motorola Signature 16+512 GB",
@@ -10985,6 +11098,26 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "Tonino Lamborghini Antares 2+32 GB",
+      "rok": 2015,
+      "typ": "flagship",
+      "geekbench6_single": 400,
+      "cena_kc": 29990,
+      "cena_typ": "novy",
+      "baterie_mah": 2500,
+      "podpora": "Android aktualizace ukončené; ŠÍLENĚ PŘEDRAŽENÉ: logo Lamborghini, výkon jako kalkulačka"
+    },
+    {
+      "nazev": "vivo X300 Pro 12+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3473,
+      "cena_kc": 29990,
+      "cena_typ": "novy",
+      "baterie_mah": 6510,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 14 Ultra 16+1 TB",
       "rok": 2024,
       "typ": "flagship",
@@ -11015,34 +11148,14 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 16 Pro 512 GB",
-      "rok": 2024,
+      "nazev": "iPhone 14 Pro 2 TB",
+      "rok": 2022,
       "typ": "flagship",
-      "geekbench6_single": 3370,
-      "cena_kc": 29990,
+      "geekbench6_single": 2500,
+      "cena_kc": 30490,
       "cena_typ": "bazar",
-      "baterie_mah": 3582,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iPhone Air 256 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3775,
-      "cena_kc": 29990,
-      "cena_typ": "novy",
-      "baterie_mah": 3149,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "vivo X300 Pro 12+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3473,
-      "cena_kc": 29990,
-      "cena_typ": "novy",
-      "baterie_mah": 6510,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+      "baterie_mah": 3200,
+      "podpora": "iOS 26, podpora běží"
     },
     {
       "nazev": "Samsung Galaxy S26+ (Snapdragon, USA)",
@@ -11055,16 +11168,6 @@
       "podpora": "7 let aktualizací, do cca 2033"
     },
     {
-      "nazev": "iPhone 14 Pro 2 TB",
-      "rok": 2022,
-      "typ": "flagship",
-      "geekbench6_single": 2500,
-      "cena_kc": 30490,
-      "cena_typ": "bazar",
-      "baterie_mah": 3200,
-      "podpora": "iOS 26, podpora běží"
-    },
-    {
       "nazev": "Honor Magic7 Pro 16+1 TB",
       "rok": 2024,
       "typ": "flagship",
@@ -11073,6 +11176,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5850,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 17 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3680,
+      "cena_kc": 30990,
+      "cena_typ": "novy",
+      "baterie_mah": 3692,
+      "podpora": "iOS aktualizace do cca 2032"
     },
     {
       "nazev": "RedMagic 11S Pro 16+512 GB",
@@ -11105,16 +11218,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 17 512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3680,
-      "cena_kc": 30990,
-      "cena_typ": "novy",
-      "baterie_mah": 3692,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
       "nazev": "Google Pixel 10 Pro XL 12+512 GB",
       "rok": 2025,
       "typ": "flagship",
@@ -11132,6 +11235,46 @@
       "cena_kc": 31990,
       "cena_typ": "novy",
       "baterie_mah": 6270,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 15 Pro Max 1 TB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2910,
+      "cena_kc": 31990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4441,
+      "podpora": "iOS aktualizace do cca 2030"
+    },
+    {
+      "nazev": "iPhone 17 Pro",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3846,
+      "cena_kc": 31990,
+      "cena_typ": "novy",
+      "baterie_mah": 4252,
+      "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "iPhone 17e Gold Edition 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3800,
+      "cena_kc": 31990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: zlatá edice"
+    },
+    {
+      "nazev": "iQOO 15 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3650,
+      "cena_kc": 31990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -11195,46 +11338,6 @@
       "podpora": "Aktualizace do cca 2028"
     },
     {
-      "nazev": "Xiaomi 15 Ultra 12+512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3150,
-      "cena_kc": 31990,
-      "cena_typ": "novy",
-      "baterie_mah": 5410,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 15 Pro Max 1 TB",
-      "rok": 2023,
-      "typ": "flagship",
-      "geekbench6_single": 2910,
-      "cena_kc": 31990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4441,
-      "podpora": "iOS aktualizace do cca 2030"
-    },
-    {
-      "nazev": "iPhone 17 Pro",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3846,
-      "cena_kc": 31990,
-      "cena_typ": "novy",
-      "baterie_mah": 4252,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "iQOO 15 16+1 TB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3650,
-      "cena_kc": 31990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
       "nazev": "vivo X300 16+1 TB",
       "rok": 2025,
       "typ": "flagship",
@@ -11252,6 +11355,16 @@
       "cena_kc": 31990,
       "cena_typ": "novy",
       "baterie_mah": 6510,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 15 Ultra 12+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3150,
+      "cena_kc": 31990,
+      "cena_typ": "novy",
+      "baterie_mah": 5410,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -11293,6 +11406,16 @@
       "cena_typ": "novy",
       "baterie_mah": 7000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 16 Pro Max 512 GB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3385,
+      "cena_kc": 32990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4685,
+      "podpora": "iOS aktualizace do cca 2031"
     },
     {
       "nazev": "OnePlus 15 16+1 TB",
@@ -11345,6 +11468,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "vivo X200 Pro 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2750,
+      "cena_kc": 32990,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 17 16+1 TB",
       "rok": 2025,
       "typ": "flagship",
@@ -11362,26 +11495,6 @@
       "cena_kc": 32990,
       "cena_typ": "novy",
       "baterie_mah": 6300,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16 Pro Max 512 GB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3385,
-      "cena_kc": 32990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4685,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "vivo X200 Pro 16+1 TB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2750,
-      "cena_kc": 32990,
-      "cena_typ": "novy",
-      "baterie_mah": 6000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -11403,6 +11516,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "7 let aktualizací, do cca 2033"
+    },
+    {
+      "nazev": "iPhone Air 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3775,
+      "cena_kc": 33990,
+      "cena_typ": "novy",
+      "baterie_mah": 3149,
+      "podpora": "iOS aktualizace do cca 2032"
     },
     {
       "nazev": "RedMagic 11 Pro 16+1 TB",
@@ -11445,16 +11568,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone Air 512 GB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3775,
-      "cena_kc": 33990,
-      "cena_typ": "novy",
-      "baterie_mah": 3149,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
       "nazev": "iPhone 15 Pro 2 TB",
       "rok": 2023,
       "typ": "flagship",
@@ -11473,6 +11586,16 @@
       "cena_typ": "novy",
       "baterie_mah": 5800,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Gold OC 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3830,
+      "cena_kc": 34990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: zlato a pár bodů navíc"
     },
     {
       "nazev": "Google Pixel 10 Pro 16+1 TB",
@@ -11505,6 +11628,26 @@
       "podpora": "7 let aktualizací, do cca 2033"
     },
     {
+      "nazev": "iPhone 16 Pro 1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3370,
+      "cena_kc": 34990,
+      "cena_typ": "bazar",
+      "baterie_mah": 3582,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 18 Pro",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 34990,
+      "cena_typ": "novy",
+      "baterie_mah": 4400,
+      "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
       "nazev": "Motorola Signature 16+1 TB",
       "rok": 2026,
       "typ": "flagship",
@@ -11525,6 +11668,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "RedMagic 11 Pro Transparent 16+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3745,
+      "cena_kc": 34990,
+      "cena_typ": "novy",
+      "baterie_mah": 7500,
+      "podpora": "2-3 aktualizace Androidu; PŘEDRAŽENÉ: průhledná herní edice"
+    },
+    {
       "nazev": "Samsung Galaxy Z Fold6 512 GB",
       "rok": 2024,
       "typ": "flagship",
@@ -11533,6 +11686,16 @@
       "cena_typ": "bazar",
       "baterie_mah": 4400,
       "podpora": "7 let aktualizací, do cca 2031"
+    },
+    {
+      "nazev": "vivo X300 Ultra",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3500,
+      "cena_kc": 34990,
+      "cena_typ": "novy",
+      "baterie_mah": 6600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "Xiaomi 15 Pro 16+1 TB",
@@ -11555,34 +11718,14 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 16 Pro 1 TB",
-      "rok": 2024,
+      "nazev": "iPhone 17 Pro Max",
+      "rok": 2025,
       "typ": "flagship",
-      "geekbench6_single": 3370,
-      "cena_kc": 34990,
-      "cena_typ": "bazar",
-      "baterie_mah": 3582,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "iPhone 18 Pro",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 4100,
-      "cena_kc": 34990,
+      "geekbench6_single": 3891,
+      "cena_kc": 35990,
       "cena_typ": "novy",
-      "baterie_mah": 4400,
-      "podpora": "iOS aktualizace do cca 2033"
-    },
-    {
-      "nazev": "vivo X300 Ultra",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 3500,
-      "cena_kc": 34990,
-      "cena_typ": "novy",
-      "baterie_mah": 6600,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+      "baterie_mah": 5088,
+      "podpora": "iOS aktualizace do cca 2032"
     },
     {
       "nazev": "RedMagic 11S Pro 16+1 TB",
@@ -11605,16 +11748,6 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "iPhone 17 Pro Max",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3891,
-      "cena_kc": 35990,
-      "cena_typ": "novy",
-      "baterie_mah": 5088,
-      "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
       "nazev": "Honor Magic8 Pro 16+1 TB",
       "rok": 2025,
       "typ": "flagship",
@@ -11622,16 +11755,6 @@
       "cena_kc": 36990,
       "cena_typ": "novy",
       "baterie_mah": 6270,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "Oppo Find X9 Pro 16+1 TB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3450,
-      "cena_kc": 36990,
-      "cena_typ": "novy",
-      "baterie_mah": 7500,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -11643,6 +11766,16 @@
       "cena_typ": "novy",
       "baterie_mah": 4252,
       "podpora": "iOS aktualizace do cca 2032"
+    },
+    {
+      "nazev": "Oppo Find X9 Pro 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3450,
+      "cena_kc": 36990,
+      "cena_typ": "novy",
+      "baterie_mah": 7500,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
       "nazev": "vivo X300 Pro 16+1 TB",
@@ -11675,6 +11808,36 @@
       "podpora": "7 let aktualizací, do cca 2031"
     },
     {
+      "nazev": "iPhone 16 Pro Max 1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3385,
+      "cena_kc": 37990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4685,
+      "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone 17e Platinum Edition 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3845,
+      "cena_kc": 37990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone 18 Pro Binned Chip Edition 512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4125,
+      "cena_kc": 37990,
+      "cena_typ": "novy",
+      "baterie_mah": 4400,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÉ: vybraný čip, malý nárůst skóre za velký příplatek"
+    },
+    {
       "nazev": "Oppo Find X9 Ultra 12+512 GB",
       "rok": 2026,
       "typ": "flagship",
@@ -11705,6 +11868,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "vivo X300 Ultra 12+512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3500,
+      "cena_kc": 37990,
+      "cena_typ": "novy",
+      "baterie_mah": 6600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
       "nazev": "Xiaomi 17 Pro 16+1 TB",
       "rok": 2025,
       "typ": "flagship",
@@ -11722,26 +11895,6 @@
       "cena_kc": 37990,
       "cena_typ": "novy",
       "baterie_mah": 6800,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "iPhone 16 Pro Max 1 TB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 3385,
-      "cena_kc": 37990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4685,
-      "podpora": "iOS aktualizace do cca 2031"
-    },
-    {
-      "nazev": "vivo X300 Ultra 12+512 GB",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 3500,
-      "cena_kc": 37990,
-      "cena_typ": "novy",
-      "baterie_mah": 6600,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -11775,6 +11928,16 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "ASUS ROG Phone 8 Pro Edition 24+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "2 aktualizace Androidu, 4 roky záplat; PŘEDRAŽENÉ: herní edice"
+    },
+    {
       "nazev": "Google Pixel 11 Pro 16+1 TB",
       "rok": 2026,
       "typ": "flagship",
@@ -11795,34 +11958,14 @@
       "podpora": "7 let aktualizací, do cca 2033"
     },
     {
-      "nazev": "Oppo Find X9 Ultra 16+512 GB",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 3500,
-      "cena_kc": 39990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "Samsung Galaxy S26 Ultra",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 3781,
-      "cena_kc": 39990,
-      "cena_typ": "novy",
-      "baterie_mah": 5200,
-      "podpora": "7 let aktualizací, do cca 2033"
-    },
-    {
-      "nazev": "Xiaomi 17 Ultra 16+512 GB",
+      "nazev": "Honor Magic8 Pro Gold 16+1 TB",
       "rok": 2025,
       "typ": "flagship",
-      "geekbench6_single": 3628,
+      "geekbench6_single": 3666,
       "cena_kc": 39990,
       "cena_typ": "novy",
-      "baterie_mah": 6800,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+      "baterie_mah": 7200,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: zlatá varianta"
     },
     {
       "nazev": "iPhone 18 Pro 512 GB",
@@ -11845,6 +11988,66 @@
       "podpora": "iOS aktualizace do cca 2033"
     },
     {
+      "nazev": "OnePlus 15 Titan 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3618,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 7300,
+      "podpora": "4 aktualizace Androidu, 6 let záplat; PŘEDRAŽENÉ: titanová varianta"
+    },
+    {
+      "nazev": "Oppo Find X2 Pro Automobili Lamborghini 12+512 GB",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1169,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 4260,
+      "podpora": "Android aktualizace ukončené; PŘEDRAŽENÉ: Lamborghini edice, starý čip"
+    },
+    {
+      "nazev": "Oppo Find X9 Ultra 16+512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3500,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Redmi K70 Pro Automobili Lamborghini 24+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Lamborghini edice"
+    },
+    {
+      "nazev": "Samsung Galaxy S26 Ultra",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3781,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "7 let aktualizací, do cca 2033"
+    },
+    {
+      "nazev": "Sirin Labs Finney U1 6+128 GB",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1008,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 3280,
+      "podpora": "Android aktualizace ukončené; PŘEDRAŽENÉ: blockchain telefon, starý čip"
+    },
+    {
       "nazev": "vivo X300 Ultra 16+512 GB",
       "rok": 2026,
       "typ": "flagship",
@@ -11855,6 +12058,36 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
+      "nazev": "Xiaomi 14 Ultra Titanium 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 5300,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: titanové tělo"
+    },
+    {
+      "nazev": "Xiaomi 17 Ultra 16+512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3628,
+      "cena_kc": 39990,
+      "cena_typ": "novy",
+      "baterie_mah": 6800,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Titan OC 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3860,
+      "cena_kc": 40990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
       "nazev": "iPhone 17 Pro Max 512 GB",
       "rok": 2025,
       "typ": "flagship",
@@ -11863,16 +12096,6 @@
       "cena_typ": "novy",
       "baterie_mah": 5088,
       "podpora": "iOS aktualizace do cca 2032"
-    },
-    {
-      "nazev": "Samsung Galaxy Z Fold6 1 TB",
-      "rok": 2024,
-      "typ": "flagship",
-      "geekbench6_single": 2280,
-      "cena_kc": 41990,
-      "cena_typ": "bazar",
-      "baterie_mah": 4400,
-      "podpora": "7 let aktualizací, do cca 2031"
     },
     {
       "nazev": "iPhone 15 Pro Max 2 TB",
@@ -11895,6 +12118,26 @@
       "podpora": "iOS aktualizace do cca 2032"
     },
     {
+      "nazev": "Samsung Galaxy Z Fold6 1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2280,
+      "cena_kc": 41990,
+      "cena_typ": "bazar",
+      "baterie_mah": 4400,
+      "podpora": "7 let aktualizací, do cca 2031"
+    },
+    {
+      "nazev": "iPhone 18 Pro Max Vapor Chamber Edition 512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4165,
+      "cena_kc": 42990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
       "nazev": "Samsung Galaxy S26 Ultra 12+512 GB",
       "rok": 2026,
       "typ": "flagship",
@@ -11913,6 +12156,26 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "iPhone 17e Diamond Cooling Edition 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3875,
+      "cena_kc": 43990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "ASUS ROG Phone 9 Pro Edition 24+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3169,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 5800,
+      "podpora": "2 aktualizace Androidu, 4 roky záplat; PŘEDRAŽENÉ: herní edice s kufříkem"
     },
     {
       "nazev": "Google Pixel 10 Pro Fold",
@@ -11955,44 +12218,14 @@
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
-      "nazev": "Oppo Find X9 Ultra 16+1 TB",
-      "rok": 2026,
+      "nazev": "Huawei Mate 40 RS Porsche Design 12+512 GB",
+      "rok": 2020,
       "typ": "flagship",
-      "geekbench6_single": 3500,
-      "cena_kc": 44990,
-      "cena_typ": "novy",
-      "baterie_mah": 7000,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
-    },
-    {
-      "nazev": "Samsung Galaxy S26 Ultra 16+512 GB",
-      "rok": 2026,
-      "typ": "flagship",
-      "geekbench6_single": 3781,
-      "cena_kc": 44990,
-      "cena_typ": "novy",
-      "baterie_mah": 5200,
-      "podpora": "7 let aktualizací, do cca 2033"
-    },
-    {
-      "nazev": "Samsung Galaxy Z Fold7",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3050,
+      "geekbench6_single": 1262,
       "cena_kc": 44990,
       "cena_typ": "novy",
       "baterie_mah": 4400,
-      "podpora": "7 let aktualizací, do cca 2032"
-    },
-    {
-      "nazev": "Xiaomi 17 Ultra 16+1 TB",
-      "rok": 2025,
-      "typ": "flagship",
-      "geekbench6_single": 3628,
-      "cena_kc": 44990,
-      "cena_typ": "novy",
-      "baterie_mah": 6800,
-      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+      "podpora": "EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: Porsche Design, starý čip"
     },
     {
       "nazev": "iPhone 16 Pro 2 TB",
@@ -12025,6 +12258,56 @@
       "podpora": "iOS aktualizace do cca 2033"
     },
     {
+      "nazev": "Motorola Razr Ducati Edition 12+512 GB (véčko)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 4500,
+      "podpora": "3 aktualizace Androidu; PŘEDRAŽENÉ: Ducati styling na véčku"
+    },
+    {
+      "nazev": "Oppo Find X9 Ultra 16+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3500,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 7000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "RedMagic 10 Pro Golden Saga 24+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3100,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 7050,
+      "podpora": "2-3 aktualizace Androidu; PŘEDRAŽENÉ: zlatá herní edice"
+    },
+    {
+      "nazev": "Samsung Galaxy S26 Ultra 16+512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3781,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "7 let aktualizací, do cca 2033"
+    },
+    {
+      "nazev": "Samsung Galaxy Z Fold7",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 4400,
+      "podpora": "7 let aktualizací, do cca 2032"
+    },
+    {
       "nazev": "vivo X300 Ultra 16+1 TB",
       "rok": 2026,
       "typ": "flagship",
@@ -12032,6 +12315,26 @@
       "cena_kc": 44990,
       "cena_typ": "novy",
       "baterie_mah": 6600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Xiaomi 12S Ultra Ducati Edition 12+512 GB (koncept edice)",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1761,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 4860,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Ducati styling"
+    },
+    {
+      "nazev": "Xiaomi 17 Ultra 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3628,
+      "cena_kc": 44990,
+      "cena_typ": "novy",
+      "baterie_mah": 6800,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
     },
     {
@@ -12045,6 +12348,26 @@
       "podpora": "iOS aktualizace do cca 2032"
     },
     {
+      "nazev": "iPhone 18 Pro Max Binned Chip Edition 512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4180,
+      "cena_kc": 45990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Vertu iPhone 17e Luxury Edition 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3890,
+      "cena_kc": 46990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
       "nazev": "iPhone 16 Pro Max 2 TB",
       "rok": 2024,
       "typ": "flagship",
@@ -12053,6 +12376,26 @@
       "cena_typ": "bazar",
       "baterie_mah": 4685,
       "podpora": "iOS aktualizace do cca 2031"
+    },
+    {
+      "nazev": "iPhone Duo Pro 512 GB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4195,
+      "cena_kc": 48990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Platinum OC 1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3905,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
     },
     {
       "nazev": "Google Pixel 10 Pro Fold 512 GB",
@@ -12065,6 +12408,16 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
+      "nazev": "Google Pixel 11 Pro XL Gold 16+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 2780,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 5250,
+      "podpora": "7 let aktualizací, do cca 2033; PŘEDRAŽENÉ: zlatá varianta, Tensor výkon"
+    },
+    {
       "nazev": "Honor Magic V5 512 GB",
       "rok": 2025,
       "typ": "flagship",
@@ -12073,6 +12426,76 @@
       "cena_typ": "novy",
       "baterie_mah": 5820,
       "podpora": "4 aktualizace Androidu, 5-6 let záplat"
+    },
+    {
+      "nazev": "Honor Magic6 RSR Porsche Design 24+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 5600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Porsche Design příplatek"
+    },
+    {
+      "nazev": "Huawei Mate 50 RS Porsche Design 12+512 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1761,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 4700,
+      "podpora": "EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: Porsche Design, starší čip"
+    },
+    {
+      "nazev": "Huawei Pura 80 Ultra Gold 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1700,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 5170,
+      "podpora": "HarmonyOS/EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: zlatá foto edice"
+    },
+    {
+      "nazev": "iPhone 18 Pro Max 1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4150,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
+      "nazev": "OnePlus Open Apex Edition 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2004,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 4805,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: speciální edice foldu"
+    },
+    {
+      "nazev": "RedMagic 11S Pro Golden Saga 24+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3777,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 7500,
+      "podpora": "2-3 aktualizace Androidu; PŘEDRAŽENÉ: zlatá herní edice"
+    },
+    {
+      "nazev": "Samsung Galaxy S25 Ultra Titanium Gold 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3057,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "7 let aktualizací, do cca 2032; PŘEDRAŽENÉ: zlatý titan"
     },
     {
       "nazev": "Samsung Galaxy S26 Ultra 16+1 TB",
@@ -12095,14 +12518,34 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
-      "nazev": "iPhone 18 Pro Max 1 TB",
-      "rok": 2026,
+      "nazev": "Vertu Aster P Baroque 8+256 GB",
+      "rok": 2022,
       "typ": "flagship",
-      "geekbench6_single": 4150,
+      "geekbench6_single": 1100,
       "cena_kc": 49990,
       "cena_typ": "novy",
-      "baterie_mah": 5400,
-      "podpora": "iOS aktualizace do cca 2033"
+      "baterie_mah": 3200,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: starší čip, luxusní materiály"
+    },
+    {
+      "nazev": "vivo X300 Ultra Titan 16+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3500,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 6600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: titanová varianta"
+    },
+    {
+      "nazev": "Xiaomi 17 Ultra Leica Gold 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3628,
+      "cena_kc": 49990,
+      "cena_typ": "novy",
+      "baterie_mah": 6800,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Leica zlatá edice"
     },
     {
       "nazev": "iPhone 17 Pro 2 TB",
@@ -12115,6 +12558,46 @@
       "podpora": "iOS aktualizace do cca 2032"
     },
     {
+      "nazev": "iPhone Duo Pro Vapor Chamber 1 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4210,
+      "cena_kc": 51990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone 17e Ultra Cooling Edition 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3920,
+      "cena_kc": 52990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 18 Pro Max Carbon OC 512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4225,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Honor Magic7 RSR Porsche Design 24+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3088,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5850,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Porsche Design příplatek"
+    },
+    {
       "nazev": "iPhone 18 Pro 2 TB",
       "rok": 2026,
       "typ": "flagship",
@@ -12123,6 +12606,66 @@
       "cena_typ": "novy",
       "baterie_mah": 4400,
       "podpora": "iOS aktualizace do cca 2033"
+    },
+    {
+      "nazev": "iPhone Duo 256 GB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÉ: platíš hlavně za skládací displej"
+    },
+    {
+      "nazev": "Oppo Find N5 16+1 TB (fold)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3000,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5600,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: tenký fold"
+    },
+    {
+      "nazev": "Samsung Galaxy S26 Ultra Titanium Gold 16+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3781,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "7 let aktualizací, do cca 2033; PŘEDRAŽENÉ: zlatý titan, výkon stejný"
+    },
+    {
+      "nazev": "Vertu Metavertu 12+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2004,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: luxury značka"
+    },
+    {
+      "nazev": "vivo X Fold5 16+1 TB (fold)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 54990,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: velký fold"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Diamond Edition 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3935,
+      "cena_kc": 55990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
     },
     {
       "nazev": "iPhone 17 Pro Max 2 TB",
@@ -12165,14 +12708,74 @@
       "podpora": "7 let aktualizací, do cca 2032"
     },
     {
-      "nazev": "Samsung Galaxy Z Fold8 Ultra",
+      "nazev": "iPhone 18 Pro Max Liquid Cooling Edition 1 TB",
       "rok": 2026,
       "typ": "flagship",
-      "geekbench6_single": 3750,
+      "geekbench6_single": 4240,
+      "cena_kc": 57990,
+      "cena_typ": "novy",
+      "baterie_mah": 5450,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone 17e Titan Ultra OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3950,
+      "cena_kc": 58990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Google Pixel 11 Pro Fold 1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 2780,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "7 let aktualizací, do cca 2033; PŘEDRAŽENÉ: fold s Tensorem"
+    },
+    {
+      "nazev": "Honor Magic V2 RSR Porsche Design 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2004,
       "cena_kc": 59990,
       "cena_typ": "novy",
       "baterie_mah": 5000,
-      "podpora": "7 let aktualizací, do cca 2033"
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Porsche Design fold"
+    },
+    {
+      "nazev": "Huawei Mate 70 RS Ultimate 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1700,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5700,
+      "podpora": "HarmonyOS/EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: Ultimate edice"
+    },
+    {
+      "nazev": "Huawei Mate X7 16+1 TB (fold)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 1800,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5600,
+      "podpora": "EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: fold bez Google služeb"
+    },
+    {
+      "nazev": "iPhone 17 Pro Max Gold Edition 2 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3891,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5088,
+      "podpora": "iOS aktualizace do cca 2032; PŘEDRAŽENÉ: zlatá edice"
     },
     {
       "nazev": "iPhone 18 Pro Max 2 TB",
@@ -12185,6 +12788,106 @@
       "podpora": "iOS aktualizace do cca 2033"
     },
     {
+      "nazev": "iPhone Duo 512 GB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÉ: platíš hlavně za skládací displej"
+    },
+    {
+      "nazev": "Mobiado Grand Touch Aston Martin 8+256 GB",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1000,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 3500,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: Aston Martin edice, slabý čip"
+    },
+    {
+      "nazev": "Samsung Galaxy Z Fold8 Ultra",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3750,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "7 let aktualizací, do cca 2033"
+    },
+    {
+      "nazev": "Vertu Ironflip 12+512 GB (véčko)",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 59990,
+      "cena_typ": "novy",
+      "baterie_mah": 4310,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: luxury véčko"
+    },
+    {
+      "nazev": "iPhone Duo Pro Titan OC 1 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4255,
+      "cena_kc": 60990,
+      "cena_typ": "novy",
+      "baterie_mah": 5150,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Goldgenie iPhone 17e 24k Gold OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3965,
+      "cena_kc": 61990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Vertu Agent Q Ultra OC 16+1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4270,
+      "cena_kc": 63990,
+      "cena_typ": "novy",
+      "baterie_mah": 5565,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Goldgenie Samsung Galaxy S25 Ultra Gold 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3057,
+      "cena_kc": 64990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "7 let aktualizací, do cca 2032; PŘEDRAŽENÉ: pozlacený flagship"
+    },
+    {
+      "nazev": "iPhone 17e Carbon Ultra Edition 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3980,
+      "cena_kc": 64990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone 18 Pro Max Cosmic Gold 2 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4150,
+      "cena_kc": 64990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÉ: speciální barva a 2 TB"
+    },
+    {
       "nazev": "Samsung Galaxy Z Fold8 Ultra 512 GB",
       "rok": 2026,
       "typ": "flagship",
@@ -12195,6 +12898,306 @@
       "podpora": "7 let aktualizací, do cca 2033"
     },
     {
+      "nazev": "Samsung W25 16+1 TB (luxusní Fold, Čína)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 64990,
+      "cena_typ": "novy",
+      "baterie_mah": 4400,
+      "podpora": "7 let aktualizací, do cca 2032; PŘEDRAŽENÉ: luxusní verze Foldu pro Čínu"
+    },
+    {
+      "nazev": "Vertu Signature V 12+512 GB",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1761,
+      "cena_kc": 64990,
+      "cena_typ": "novy",
+      "baterie_mah": 4200,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: klasický luxury design"
+    },
+    {
+      "nazev": "Caviar iPhone Duo Pro Gold OC 1 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4285,
+      "cena_kc": 66990,
+      "cena_typ": "novy",
+      "baterie_mah": 5150,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Gold Diamond OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 3995,
+      "cena_kc": 67990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 17 Pro Titan 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3846,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 4252,
+      "podpora": "iOS aktualizace do cca 2032; PŘEDRAŽENÉ: titanová úprava"
+    },
+    {
+      "nazev": "Gresso iPhone 17 Pro Titanium 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3846,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 4252,
+      "podpora": "iOS aktualizace do cca 2032; PŘEDRAŽENÉ: luxusní titanové tělo"
+    },
+    {
+      "nazev": "Honor Magic V5 RSR Porsche Design 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3050,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 5820,
+      "podpora": "4 aktualizace Androidu, 5-6 let záplat; PŘEDRAŽENÉ: Porsche Design příplatek"
+    },
+    {
+      "nazev": "Huawei Mate XT Ultimate 16+512 GB (trifold)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 5600,
+      "podpora": "EMUI, podpora omezená bez Google služeb; PŘEDRAŽENÉ: trojitý fold"
+    },
+    {
+      "nazev": "iPhone 18 Pro Max Diamond Cooling Edition 2 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4300,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone Duo 1 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; PŘEDRAŽENÉ: stejný výkon, dražší úložiště"
+    },
+    {
+      "nazev": "Vertu Metavertu 2 16+1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2203,
+      "cena_kc": 69990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "Android aktualizace omezené; PŘEDRAŽENÉ: luxury Web3 telefon"
+    },
+    {
+      "nazev": "iPhone 17e Platinum Ultra OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 4010,
+      "cena_kc": 70990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone Duo Ultra Titan 2 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4315,
+      "cena_kc": 72990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Vertu Agent Q Budget Edition 16+1 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 4025,
+      "cena_kc": 73990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 18 Pro Max Titan 512 GB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4150,
+      "cena_kc": 74990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: titanová úprava, výkon stejný"
+    },
+    {
+      "nazev": "Goldgenie iPhone 17 Pro Max 24k Gold 512 GB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3891,
+      "cena_kc": 74990,
+      "cena_typ": "novy",
+      "baterie_mah": 5088,
+      "podpora": "iOS aktualizace do cca 2032; ŠÍLENĚ PŘEDRAŽENÉ: 24k zlato, výkon stejný"
+    },
+    {
+      "nazev": "Samsung W26 16+1 TB (luxusní Fold, Čína)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3750,
+      "cena_kc": 74990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "7 let aktualizací, do cca 2033; PŘEDRAŽENÉ: luxusní verze Foldu pro Čínu"
+    },
+    {
+      "nazev": "Caviar iPhone 18 Pro Max Platinum OC 2 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4330,
+      "cena_kc": 75990,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Caviar iPhone 17e Platinum Diamond OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 4040,
+      "cena_kc": 76990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone Duo Ultra Caviar Gold OC 2 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4345,
+      "cena_kc": 78990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "iOS/Android aktualizace dle modelu do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "Brikk iPhone 16 Pro Max Diamond 1 TB",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 3385,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 4685,
+      "podpora": "iOS aktualizace do cca 2031; ŠÍLENĚ PŘEDRAŽENÉ: diamanty, starší čip"
+    },
+    {
+      "nazev": "Caviar iPhone 17 Pro Max Gold 1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3891,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5088,
+      "podpora": "iOS aktualizace do cca 2032; ŠÍLENĚ PŘEDRAŽENÉ: zlato místo výkonu"
+    },
+    {
+      "nazev": "Caviar iPhone 18 Pro Max Gold 1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4150,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5400,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: zlatá úprava, výkon stejný jako obyčejný iPhone"
+    },
+    {
+      "nazev": "Caviar iPhone Duo Titan 512 GB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: titanový skládací iPhone"
+    },
+    {
+      "nazev": "Caviar Samsung Galaxy S26 Ultra Gold 1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3781,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "7 let aktualizací, do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: zlatá úprava, výkon stejný"
+    },
+    {
+      "nazev": "Caviar Samsung Galaxy Z Fold8 Ultra Gold 1 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3750,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "7 let aktualizací, do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: zlatý fold"
+    },
+    {
+      "nazev": "Huawei Mate XT Ultimate 16+1 TB (trifold)",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5600,
+      "podpora": "EMUI, podpora omezená bez Google služeb; ŠÍLENĚ PŘEDRAŽENÉ: trojitý fold, výkon slabší než iPhone"
+    },
+    {
+      "nazev": "iPhone 17e Ultra Caviar Gold OC 2 TB",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 4055,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 4000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÝ BUDGET: luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc"
+    },
+    {
+      "nazev": "iPhone Duo 2 TB Titan (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: titan a 2 TB, výkon jako levnější Duo"
+    },
+    {
+      "nazev": "iPhone Duo Caviar Gold 1 TB (skládací)",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 4100,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "iOS aktualizace do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: zlatý skládací iPhone"
+    },
+    {
       "nazev": "Samsung Galaxy Z Fold8 Ultra 1 TB",
       "rok": 2026,
       "typ": "flagship",
@@ -12203,6 +13206,36 @@
       "cena_typ": "novy",
       "baterie_mah": 5000,
       "podpora": "7 let aktualizací, do cca 2033"
+    },
+    {
+      "nazev": "Samsung Galaxy Z Fold8 Ultra Titan 2 TB",
+      "rok": 2026,
+      "typ": "flagship",
+      "geekbench6_single": 3750,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "7 let aktualizací, do cca 2033; ŠÍLENĚ PŘEDRAŽENÉ: titan a 2 TB fold"
+    },
+    {
+      "nazev": "Vertu Agent Q 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3000,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5565,
+      "podpora": "Android aktualizace omezené; ŠÍLENĚ PŘEDRAŽENÉ: luxury značka, AI asistent místo výkonu"
+    },
+    {
+      "nazev": "Vertu Agent Q Gold 16+1 TB",
+      "rok": 2025,
+      "typ": "flagship",
+      "geekbench6_single": 3000,
+      "cena_kc": 79990,
+      "cena_typ": "novy",
+      "baterie_mah": 5565,
+      "podpora": "Android aktualizace omezené; ŠÍLENĚ PŘEDRAŽENÉ: zlatý Vertu"
     }
   ]
 }
