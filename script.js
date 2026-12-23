@@ -268,6 +268,21 @@ const preklady = [
 ["– specifikace telefonů","– phone specifications","– характеристики телефонов","– specyfikacje telefonów","– Telefonspezifikationen","– especificaciones de los teléfonos","– caractéristiques des téléphones"]
 ];
 const nahrady = [
+["luxusní edice přidá jen","the luxury edition adds only","люксовая версия добавляет лишь","luksusowa edycja dodaje tylko","die Luxus-Edition bringt nur","la edición de lujo añade solo","l'édition de luxe n'ajoute que"],
+["titanové tělo","titanium body","титановый корпус","tytanowa obudowa","Titangehäuse","cuerpo de titanio","boîtier en titane"],
+["luxusní edice","luxury edition","люксовая версия","luksusowa edycja","Luxus-Edition","edición de lujo","édition de luxe"],
+["navíc za tisíce","extra for thousands","сверху за тысячи","więcej za tysiące","extra für tausende","más por miles","en plus pour des milliers"],
+["blíží se ke konci","is coming to an end","подходит к концу","dobiega końca","geht zu Ende","está llegando a su fin","touche à sa fin"],
+["přidá jen","adds only","добавляет лишь","dodaje tylko","bringt nur","añade solo","n'ajoute que"],
+["titanové","titanium","титановый","tytanowa","Titan","de titanio","en titane"],
+["luxusní","luxury","люксовая","luksusowa","Luxus","de lujo","de luxe"],
+["edice","edition","версия","edycja","Edition","edición","édition"],
+["tělo","body","корпус","obudowa","Gehäuse","cuerpo","boîtier"],
+["končí","is ending","заканчивается","się kończy","endet","termina","se termine"],
+["běží","ongoing","продолжается","trwa","läuft","en curso","en cours"],
+["navíc","extra","сверху","więcej","extra","más","en plus"],
+["tisíce","thousands","тысячи","tysiące","tausende","miles","des milliers"],
+["korun","crowns","крон","koron","Kronen","coronas","couronnes"],
 ["podpora se blíží ke konci","support is coming to an end","поддержка подходит к концу","wsparcie dobiega końca","Support geht zu Ende","el soporte está llegando a su fin","le support touche à sa fin"],
 ["bez Google služeb","without Google services","без сервисов Google","bez usług Google","ohne Google-Dienste","sin servicios de Google","sans les services Google"],
 ["let aktualizací","years of updates","лет обновлений","lat aktualizacji","Jahre Updates","años de actualizaciones","ans de mises à jour"],
