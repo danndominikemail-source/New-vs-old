@@ -172,7 +172,7 @@ const rozpocetVypis = document.getElementById("rozpocet-vypis");
 function zobrazRozpocet() {
   const castka = Number(rozpocetSlider.value);
   rozpocetHodnota.textContent = castka.toLocaleString("cs-CZ") + " Kč";
-  const uroven = rozpocetData.find((d) => castka <= d[0]);
+  const uroven = rozpocetData.find((d) => castka <= d[0]) || rozpocetData[rozpocetData.length - 1];
   rozpocetVypis.innerHTML = "<div>" + uroven[1] + "</div><div>" + uroven[2] + "</div>";
 }
 rozpocetSlider.addEventListener("input", zobrazRozpocet);
@@ -193,4 +193,32 @@ document.querySelectorAll(".volba").forEach((tlacitko) => {
   });
 });
 zobrazHlasy();
+
+// Rozpočet z telefony.json (152 telefonů); při selhání fetch
+// zůstává původní statický obsah z zobrazRozpocet() jako záloha.
+let telefonyData = null;
+function radekTelefonu(t) {
+  const cena = t.cena_kc.toLocaleString("cs-CZ") + " Kč" + (t.cena_typ ? " (" + t.cena_typ + ")" : "");
+  const baterie = t.baterie_mah ? t.baterie_mah.toLocaleString("cs-CZ") + " mAh" : "baterie neuvedena";
+  return "<li><strong>" + t.nazev + "</strong> (" + t.rok + ") – Geekbench " + t.geekbench6_single + ", " + cena + ", " + baterie + ", podpora: " + (t.podpora || "neuvedena") + "</li>";
+}
+function zobrazTelefony() {
+  if (!telefonyData) return;
+  const castka = Number(rozpocetSlider.value);
+  rozpocetHodnota.textContent = castka.toLocaleString("cs-CZ") + " Kč";
+  const vRozpoctu = telefonyData.filter((t) => t.cena_kc <= castka);
+  const tabor = (typ, nadpis) => {
+    const top = vRozpoctu.filter((t) => t.typ === typ)
+      .sort((a, b) => b.geekbench6_single - a.geekbench6_single).slice(0, 1);
+    return "<div><h3>" + nadpis + "</h3>" + (top.length ? "<ol>" + top.map(radekTelefonu).join("") + "</ol>" : "<p>Žádný telefon v rozpočtu.</p>") + "</div>";
+  };
+  rozpocetVypis.innerHTML =
+    "<p style=\"grid-column:1/-1;font-weight:800\">V rozpočtu je " + vRozpoctu.length + " z " + telefonyData.length + " telefonů.</p>" +
+    tabor("flagship", "Starší flagship") + tabor("budget", "Nový budget");
+}
+fetch("telefony.json")
+  .then((odpoved) => { if (!odpoved.ok) throw new Error(odpoved.status); return odpoved.json(); })
+  .then((data) => { telefonyData = data.telefony; zobrazTelefony(); })
+  .catch(() => { telefonyData = null; });
+rozpocetSlider.addEventListener("input", zobrazTelefony);
 
