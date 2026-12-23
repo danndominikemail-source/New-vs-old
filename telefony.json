@@ -1,0 +1,1545 @@
+{
+  "meta": {
+    "popis": "Orientační data pro posuvník rozpočtu: staré flagshipy (bazar) vs moderní budget telefony (nové). Geekbench 6 single-core je typické/zaokrouhlené skóre, ceny jsou orientační české ceny v Kč k prosinci 2026 a mění se podle stavu a akcí.",
+    "aktualizovano": "2026-12-23",
+    "pocet": 152,
+    "rozsah_cen_kc": [
+      1200,
+      14500
+    ]
+  },
+  "zdroje": [
+    "https://browser.geekbench.com/",
+    "https://nanoreview.net/en/soc-list/rating",
+    "https://www.gsmarena.com/",
+    "https://www.phonearena.com/",
+    "https://mobil.bazos.cz/",
+    "https://mobilni-telefony.heureka.cz/",
+    "https://www.huramobil.cz/",
+    "https://www.alza.cz/",
+    "https://www.mi.com/cz/product-list/phone/redmi/",
+    "https://support.google.com/nexus/answer/4457705?hl=en-GB"
+  ],
+  "telefony": [
+    {
+      "nazev": "Samsung Galaxy S9",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 770,
+      "cena_kc": 1200,
+      "cena_typ": "bazar",
+      "baterie_mah": 3000,
+      "podpora": "Android 10, konec podpory"
+    },
+    {
+      "nazev": "iPhone 8",
+      "rok": 2017,
+      "typ": "flagship",
+      "geekbench6_single": 1090,
+      "cena_kc": 1500,
+      "cena_typ": "bazar",
+      "baterie_mah": 1821,
+      "podpora": "iOS 16, konec podpory"
+    },
+    {
+      "nazev": "Google Pixel 4a",
+      "rok": 2020,
+      "typ": "budget",
+      "geekbench6_single": 700,
+      "cena_kc": 1800,
+      "cena_typ": "bazar",
+      "baterie_mah": 3140,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Google Pixel 4",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 910,
+      "cena_kc": 2000,
+      "cena_typ": "bazar",
+      "baterie_mah": 2800,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy S10e",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 830,
+      "cena_kc": 2000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3100,
+      "podpora": "Android 12, konec podpory"
+    },
+    {
+      "nazev": "iPhone X",
+      "rok": 2017,
+      "typ": "flagship",
+      "geekbench6_single": 1080,
+      "cena_kc": 2000,
+      "cena_typ": "bazar",
+      "baterie_mah": 2716,
+      "podpora": "iOS 16, konec podpory"
+    },
+    {
+      "nazev": "iPhone XR",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1300,
+      "cena_kc": 2000,
+      "cena_typ": "bazar",
+      "baterie_mah": 2942,
+      "podpora": "iOS 18, konec podpory"
+    },
+    {
+      "nazev": "iPhone SE (2020)",
+      "rok": 2020,
+      "typ": "budget",
+      "geekbench6_single": 1650,
+      "cena_kc": 2200,
+      "cena_typ": "bazar",
+      "baterie_mah": 1821,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "Nokia 9 PureView",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 570,
+      "cena_kc": 2500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3320,
+      "podpora": "Android 11, konec podpory"
+    },
+    {
+      "nazev": "OnePlus 8",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1130,
+      "cena_kc": 2500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4300,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy S10",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 839,
+      "cena_kc": 2500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3400,
+      "podpora": "Android 12, konec podpory"
+    },
+    {
+      "nazev": "iPhone XS",
+      "rok": 2018,
+      "typ": "flagship",
+      "geekbench6_single": 1306,
+      "cena_kc": 2500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2658,
+      "podpora": "iOS 18, konec podpory"
+    },
+    {
+      "nazev": "OnePlus 8T",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1130,
+      "cena_kc": 2800,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
+      "nazev": "POCO C75",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 420,
+      "cena_kc": 2800,
+      "cena_typ": "novy",
+      "baterie_mah": 5160,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Samsung Galaxy Note10",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1050,
+      "cena_kc": 2800,
+      "cena_typ": "bazar",
+      "baterie_mah": 3500,
+      "podpora": "Android 12, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy S20 FE",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1050,
+      "cena_kc": 2800,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Xiaomi Mi 10",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1130,
+      "cena_kc": 2800,
+      "cena_typ": "bazar",
+      "baterie_mah": 4780,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Google Pixel 5",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 780,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4080,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
+      "nazev": "Huawei P30 Pro",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 880,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4200,
+      "podpora": "EMUI 12, Google služby ano, konec podpory"
+    },
+    {
+      "nazev": "LG G8X ThinQ",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 950,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "konec podpory, LG mobily ukončilo"
+    },
+    {
+      "nazev": "Motorola Moto G24",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 430,
+      "cena_kc": 3000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "1 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "OnePlus 8 Pro",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1132,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4510,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy A14",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 690,
+      "cena_kc": 3000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy S20",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 840,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy Z Flip3",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1500,
+      "cena_kc": 3000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3300,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Xiaomi Redmi 12",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 430,
+      "cena_kc": 3000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Xiaomi Redmi 13C",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 410,
+      "cena_kc": 3000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Google Pixel 6a",
+      "rok": 2022,
+      "typ": "budget",
+      "geekbench6_single": 1440,
+      "cena_kc": 3200,
+      "cena_typ": "bazar",
+      "baterie_mah": 4410,
+      "podpora": "podpora do 2027"
+    },
+    {
+      "nazev": "Samsung Galaxy A05s",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 415,
+      "cena_kc": 3200,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 4 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy Note10+",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1060,
+      "cena_kc": 3200,
+      "cena_typ": "bazar",
+      "baterie_mah": 4300,
+      "podpora": "Android 12, konec podpory"
+    },
+    {
+      "nazev": "Xiaomi Mi 11",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1550,
+      "cena_kc": 3200,
+      "cena_typ": "bazar",
+      "baterie_mah": 4600,
+      "podpora": "Android 14, podpora u konce"
+    },
+    {
+      "nazev": "Google Pixel 6",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1440,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4614,
+      "podpora": "podpora do 2026"
+    },
+    {
+      "nazev": "Infinix Hot 40 Pro",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 670,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "1 verze Androidu, bezpečnost cca 2 roky"
+    },
+    {
+      "nazev": "Motorola Moto G35 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 743,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "1 verze Androidu, bezpečnost 2 roky"
+    },
+    {
+      "nazev": "Nokia G42 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 750,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, bezpečnost do 2026"
+    },
+    {
+      "nazev": "OnePlus 9",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1540,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
+      "nazev": "Samsung Galaxy S21 FE",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Xiaomi Redmi 13",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 450,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5030,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 14 4G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 725,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5500,
+      "podpora": "4 verze Androidu, bezpečnost cca do 2031"
+    },
+    {
+      "nazev": "iPhone 11",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1707,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3110,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "iPhone 11 Pro",
+      "rok": 2019,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3046,
+      "podpora": "iOS 26, podpora se blíží ke konci"
+    },
+    {
+      "nazev": "iPhone 12 mini",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2227,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iPhone SE (2022)",
+      "rok": 2022,
+      "typ": "budget",
+      "geekbench6_single": 2050,
+      "cena_kc": 3500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2018,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "realme C67",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 3500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Samsung Galaxy S21",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1480,
+      "cena_kc": 3800,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Huawei P40 Pro",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1020,
+      "cena_kc": 4000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4200,
+      "podpora": "EMUI 12, bez Google služeb, konec podpory"
+    },
+    {
+      "nazev": "POCO M6",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 750,
+      "cena_kc": 4000,
+      "cena_typ": "novy",
+      "baterie_mah": 5030,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Samsung Galaxy Z Flip4",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1820,
+      "cena_kc": 4000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3700,
+      "podpora": "Android 16, bezpečnost do cca 2027"
+    },
+    {
+      "nazev": "Sony Xperia 5 III",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1530,
+      "cena_kc": 4000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Xiaomi 12",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1350,
+      "cena_kc": 4000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 12",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 440,
+      "cena_kc": 4000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2027"
+    },
+    {
+      "nazev": "Google Pixel 7a",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1460,
+      "cena_kc": 4200,
+      "cena_typ": "bazar",
+      "baterie_mah": 4385,
+      "podpora": "podpora do 2028"
+    },
+    {
+      "nazev": "Google Pixel 7",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1460,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4355,
+      "podpora": "podpora do 2027"
+    },
+    {
+      "nazev": "Honor X8b",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 460,
+      "cena_kc": 4500,
+      "cena_typ": "novy",
+      "baterie_mah": 4500,
+      "podpora": "cca 2 verze Androidu"
+    },
+    {
+      "nazev": "Huawei Mate 40 Pro",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1020,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4400,
+      "podpora": "EMUI 12, bez Google služeb, konec podpory"
+    },
+    {
+      "nazev": "LG V60 ThinQ",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1130,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Motorola Moto G54 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 4500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
+    },
+    {
+      "nazev": "Samsung Galaxy A15 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 680,
+      "cena_kc": 4500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "Samsung Galaxy A16 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 965,
+      "cena_kc": 4500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "6 verzí Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Sony Xperia 1 III",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1530,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 4G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 440,
+      "cena_kc": 4500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "iPhone 12",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 4500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2815,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Samsung Galaxy S22",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 4800,
+      "cena_typ": "bazar",
+      "baterie_mah": 3700,
+      "podpora": "Android 16, bezpečnost do cca 2027"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 15",
+      "rok": 2026,
+      "typ": "budget",
+      "geekbench6_single": 850,
+      "cena_kc": 4990,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "podpora cca do 2030"
+    },
+    {
+      "nazev": "Motorola Moto G55 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1050,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost do 2028"
+    },
+    {
+      "nazev": "OnePlus 9 Pro",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1540,
+      "cena_kc": 5000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 14, konec podpory"
+    },
+    {
+      "nazev": "POCO M6 Pro",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 730,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy A17 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 723,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "6 verzí Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Samsung Galaxy Note20 Ultra",
+      "rok": 2020,
+      "typ": "flagship",
+      "geekbench6_single": 1220,
+      "cena_kc": 5000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "Android 13, konec podpory"
+    },
+    {
+      "nazev": "Xiaomi 12 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1650,
+      "cena_kc": 5000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4600,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 750,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "realme 12 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 735,
+      "cena_kc": 5000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Google Pixel 7 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2027"
+    },
+    {
+      "nazev": "Honor 200 Lite",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 775,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 4500,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Huawei P50 Pro",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1500,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4360,
+      "podpora": "EMUI 12, bez Google služeb, konec podpory"
+    },
+    {
+      "nazev": "Infinix Note 40 Pro",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 670,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Motorola Moto G84 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "bezpečnost cca do 2027, málo verzí Androidu"
+    },
+    {
+      "nazev": "OnePlus 10 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1650,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "Android 15, podpora končí"
+    },
+    {
+      "nazev": "Samsung Galaxy A34 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1050,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "Xiaomi Mi 11 Ultra",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1550,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "Android 14, podpora u konce"
+    },
+    {
+      "nazev": "iPhone 13 mini",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 5500,
+      "cena_typ": "bazar",
+      "baterie_mah": 2406,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "iQOO Z9",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1170,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "realme 13 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 780,
+      "cena_kc": 5500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Asus ROG Phone 5",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 6000,
+      "cena_typ": "bazar",
+      "baterie_mah": 6000,
+      "podpora": "2 verze Androidu, bezpečnost do 2023"
+    },
+    {
+      "nazev": "Google Pixel 8",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1720,
+      "cena_kc": 6000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4575,
+      "podpora": "7 let podpory, do 2030"
+    },
+    {
+      "nazev": "Motorola Edge 50 Fusion",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1015,
+      "cena_kc": 6000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost do 2028"
+    },
+    {
+      "nazev": "Motorola Moto G75 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 6000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 5 let bezpečnostních záplat"
+    },
+    {
+      "nazev": "Motorola Moto G85 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 945,
+      "cena_kc": 6000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost do 2028"
+    },
+    {
+      "nazev": "Nothing CMF Phone 1",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1010,
+      "cena_kc": 6000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "OnePlus 11",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 6000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost cca 5 let"
+    },
+    {
+      "nazev": "Honor Magic6 Lite",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 900,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5300,
+      "podpora": "cca 2 verze Androidu, bezpečnost cca 3 roky"
+    },
+    {
+      "nazev": "Nothing CMF Phone 2 Pro",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1000,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "POCO X6",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1015,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "Samsung Galaxy A25 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 975,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "Samsung Galaxy A26 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1000,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "6 verzí Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Samsung Galaxy A54 5G",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1000,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "Sharp Aquos sense8",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 940,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "Android 13 až 15"
+    },
+    {
+      "nazev": "Ulefone Armor 24",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 680,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 22000,
+      "podpora": "prakticky bez velkých aktualizací"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 14 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 850,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5110,
+      "podpora": "podpora cca do 2029"
+    },
+    {
+      "nazev": "iPhone 13",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 2150,
+      "cena_kc": 6500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3240,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "realme 12 Pro 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 6500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Motorola Edge 30 Ultra",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1700,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4610,
+      "podpora": "3 verze Androidu, bezpečnost cca do 2026"
+    },
+    {
+      "nazev": "Motorola Edge 60 Fusion",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1055,
+      "cena_kc": 7000,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "3 verze Androidu, bezpečnost do 2029"
+    },
+    {
+      "nazev": "Oppo Find X5 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "podpora u konce"
+    },
+    {
+      "nazev": "POCO X7",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1020,
+      "cena_kc": 7000,
+      "cena_typ": "novy",
+      "baterie_mah": 5110,
+      "podpora": "podpora cca do 2029"
+    },
+    {
+      "nazev": "Samsung Galaxy S21 Ultra",
+      "rok": 2021,
+      "typ": "flagship",
+      "geekbench6_single": 1450,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let, končí"
+    },
+    {
+      "nazev": "Samsung Galaxy S22 Ultra",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "Android 16, bezpečnost do cca 2027"
+    },
+    {
+      "nazev": "Sharp Aquos R7",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "krátká podpora, v ČR hlavně import"
+    },
+    {
+      "nazev": "Vivo X80 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1600,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4700,
+      "podpora": "cca 3 verze Androidu, podpora u konce"
+    },
+    {
+      "nazev": "Xiaomi 13",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 7000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4500,
+      "podpora": "bezpečnost do cca 2028"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 13 Pro 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1010,
+      "cena_kc": 7000,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "realme 14 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1150,
+      "cena_kc": 7000,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "cca 2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy S23",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1990,
+      "cena_kc": 7200,
+      "cena_typ": "bazar",
+      "baterie_mah": 3900,
+      "podpora": "4 verze Androidu, bezpečnost do cca 2028"
+    },
+    {
+      "nazev": "Honor Magic7 Lite",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 915,
+      "cena_kc": 7500,
+      "cena_typ": "novy",
+      "baterie_mah": 6600,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy A35 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1025,
+      "cena_kc": 7500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "Xiaomi 13T Pro",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1700,
+      "cena_kc": 7500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "bezpečnost cca do 2028"
+    },
+    {
+      "nazev": "Asus Zenfone 9",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1700,
+      "cena_kc": 8000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4300,
+      "podpora": "2 verze Androidu, bezpečnost cca do 2026"
+    },
+    {
+      "nazev": "CAT S75",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 920,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "slabá a nejistá podpora"
+    },
+    {
+      "nazev": "Honor 200",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1150,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5200,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "Motorola Edge 50",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1130,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost do 2029"
+    },
+    {
+      "nazev": "OnePlus 12R",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1650,
+      "cena_kc": 8000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5500,
+      "podpora": "3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "POCO F6",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1650,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "Samsung Galaxy A36 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1020,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "6 verzí Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Sony Xperia 1 IV",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 1550,
+      "cena_kc": 8000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, podpora skončila"
+    },
+    {
+      "nazev": "Vivo V30",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1160,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "cca 2-3 verze Androidu"
+    },
+    {
+      "nazev": "Xiaomi Redmi Note 14 Pro 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1020,
+      "cena_kc": 8000,
+      "cena_typ": "novy",
+      "baterie_mah": 5110,
+      "podpora": "podpora cca do 2029"
+    },
+    {
+      "nazev": "iPhone 14",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 8000,
+      "cena_typ": "bazar",
+      "baterie_mah": 3279,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Google Pixel 8 Pro",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1720,
+      "cena_kc": 8500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5050,
+      "podpora": "7 let podpory, do 2030"
+    },
+    {
+      "nazev": "POCO X6 Pro",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1350,
+      "cena_kc": 8500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "podpora cca do 2028"
+    },
+    {
+      "nazev": "Google Pixel 8a",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1710,
+      "cena_kc": 9000,
+      "cena_typ": "novy",
+      "baterie_mah": 4492,
+      "podpora": "7 let podpory, do 2031"
+    },
+    {
+      "nazev": "Nothing Phone (2a)",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1130,
+      "cena_kc": 9000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "Samsung Galaxy A55 5G",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1160,
+      "cena_kc": 9000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost 5 let"
+    },
+    {
+      "nazev": "iQOO 11",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 9000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "cca 3 verze Androidu, bezpečnost 4 roky"
+    },
+    {
+      "nazev": "POCO X7 Pro",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1580,
+      "cena_kc": 9200,
+      "cena_typ": "novy",
+      "baterie_mah": 6000,
+      "podpora": "podpora cca do 2029"
+    },
+    {
+      "nazev": "HMD Skyline",
+      "rok": 2024,
+      "typ": "budget",
+      "geekbench6_single": 1000,
+      "cena_kc": 9500,
+      "cena_typ": "novy",
+      "baterie_mah": 4600,
+      "podpora": "2 verze Androidu, bezpečnost 3 roky"
+    },
+    {
+      "nazev": "Nothing Phone (3a)",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1175,
+      "cena_kc": 9500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Samsung Galaxy S23 Ultra",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2000,
+      "cena_kc": 9500,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "4 verze Androidu, bezpečnost do cca 2028"
+    },
+    {
+      "nazev": "iPhone 15",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2550,
+      "cena_kc": 9500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3349,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Asus Zenfone 10",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 10000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4300,
+      "podpora": "2 verze Androidu, bezpečnost cca do 2027"
+    },
+    {
+      "nazev": "Samsung Galaxy A56 5G",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1360,
+      "cena_kc": 10000,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "6 verzí Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "POCO F7",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1900,
+      "cena_kc": 10190,
+      "cena_typ": "novy",
+      "baterie_mah": 6500,
+      "podpora": "podpora cca do 2029"
+    },
+    {
+      "nazev": "Samsung Galaxy S24",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2050,
+      "cena_kc": 10500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4000,
+      "podpora": "7 let podpory, do 2031"
+    },
+    {
+      "nazev": "iPhone 14 Pro",
+      "rok": 2022,
+      "typ": "flagship",
+      "geekbench6_single": 2500,
+      "cena_kc": 10500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3200,
+      "podpora": "iOS 26, podpora běží"
+    },
+    {
+      "nazev": "Fairphone 5",
+      "rok": 2023,
+      "typ": "budget",
+      "geekbench6_single": 1000,
+      "cena_kc": 11000,
+      "cena_typ": "novy",
+      "baterie_mah": 4200,
+      "podpora": "5 verzí Androidu, bezpečnost nejméně do 2031"
+    },
+    {
+      "nazev": "Google Pixel 9a",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1700,
+      "cena_kc": 11000,
+      "cena_typ": "novy",
+      "baterie_mah": 5100,
+      "podpora": "7 let podpory, do 2032"
+    },
+    {
+      "nazev": "Sony Xperia 1 V",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 1950,
+      "cena_kc": 11000,
+      "cena_typ": "bazar",
+      "baterie_mah": 5000,
+      "podpora": "2 verze Androidu, podpora skončila"
+    },
+    {
+      "nazev": "Nothing Phone (3a) Pro",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1175,
+      "cena_kc": 11500,
+      "cena_typ": "novy",
+      "baterie_mah": 5000,
+      "podpora": "3 verze Androidu, bezpečnost 6 let"
+    },
+    {
+      "nazev": "Xiaomi 14",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2200,
+      "cena_kc": 12000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4610,
+      "podpora": "bezpečnost cca do 2029"
+    },
+    {
+      "nazev": "Samsung Galaxy S24+",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 2050,
+      "cena_kc": 13000,
+      "cena_typ": "bazar",
+      "baterie_mah": 4900,
+      "podpora": "7 let podpory, do 2031"
+    },
+    {
+      "nazev": "Fairphone 6",
+      "rok": 2025,
+      "typ": "budget",
+      "geekbench6_single": 1170,
+      "cena_kc": 13500,
+      "cena_typ": "novy",
+      "baterie_mah": 4415,
+      "podpora": "podpora a díly cca do 2033"
+    },
+    {
+      "nazev": "Google Pixel 9",
+      "rok": 2024,
+      "typ": "flagship",
+      "geekbench6_single": 1700,
+      "cena_kc": 13500,
+      "cena_typ": "bazar",
+      "baterie_mah": 4700,
+      "podpora": "7 let podpory, do 2031"
+    },
+    {
+      "nazev": "iPhone 15 Pro",
+      "rok": 2023,
+      "typ": "flagship",
+      "geekbench6_single": 2900,
+      "cena_kc": 14500,
+      "cena_typ": "bazar",
+      "baterie_mah": 3274,
+      "podpora": "iOS 26, podpora běží"
+    }
+  ]
+}
