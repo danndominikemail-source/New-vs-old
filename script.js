@@ -268,6 +268,9 @@ const preklady = [
 ["– specifikace telefonů","– phone specifications","– характеристики телефонов","– specyfikacje telefonów","– Telefonspezifikationen","– especificaciones de los teléfonos","– caractéristiques des téléphones"]
 ];
 const nahrady = [
+["luxusní edice přidá jen pár bodů Geekbench za tisíce korun navíc","the luxury edition adds only a few Geekbench points for thousands of crowns extra","люксовая версия добавляет лишь несколько баллов Geekbench за тысячи крон сверху","luksusowa edycja dodaje tylko kilka punktów Geekbench za tysiące koron więcej","die Luxus-Edition bringt nur wenige Geekbench-Punkte für tausende Kronen extra","la edición de lujo añade solo unos pocos puntos de Geekbench por miles de coronas más","l'édition de luxe n'ajoute que quelques points Geekbench pour des milliers de couronnes en plus"],
+["navíc za tisíce korun","extra for thousands of crowns","сверху за тысячи крон","więcej za tysiące koron","extra für tausende Kronen","más por miles de coronas","en plus pour des milliers de couronnes"],
+["aktualizace do cca","updates until around","обновления примерно до","aktualizacje mniej więcej do","Updates bis etwa","actualizaciones hasta aproximadamente","mises à jour jusqu'à environ"],
 ["luxusní edice přidá jen","the luxury edition adds only","люксовая версия добавляет лишь","luksusowa edycja dodaje tylko","die Luxus-Edition bringt nur","la edición de lujo añade solo","l'édition de luxe n'ajoute que"],
 ["titanové tělo","titanium body","титановый корпус","tytanowa obudowa","Titangehäuse","cuerpo de titanio","boîtier en titane"],
 ["luxusní edice","luxury edition","люксовая версия","luksusowa edycja","Luxus-Edition","edición de lujo","édition de luxe"],
@@ -374,7 +377,7 @@ function prelozRetezec(text) {
     "Flagship más antiguo: " + a + " votos · Nuevo económico: " + b + " votos",
     "Ancien flagship : " + a + " votes · Nouveau budget : " + b + " votes"
   ][i - 1]);
-  nahrady.forEach((r) => { vysledek = vysledek.split(r[0]).join(r[i]); });
+  [...nahrady].sort((a, b) => b[0].length - a[0].length).forEach((r) => { vysledek = vysledek.split(r[0]).join(r[i]); });
   return vysledek;
 }
 function prelozStranku() {
