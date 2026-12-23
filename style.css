@@ -258,5 +258,14 @@ header, section {
 .rozpocet-vypis { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
 .rozpocet-vypis > div { background: var(--sklo); border: 1px solid var(--sklo-okraj); border-radius: 20px; padding: 18px; box-shadow: var(--stin); }
 @media (max-width: 620px) { .rozpocet-vypis { grid-template-columns: 1fr; } }
+.karty-vysvetleni { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.karta-info { background: var(--sklo); border: 1px solid var(--sklo-okraj); border-radius: 20px; padding: 18px; box-shadow: var(--stin), inset 0 1px 0 var(--odlesk); }
+.karta-info h3 { margin-top: 0; }
+.volby { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0; }
+.volba { padding: 14px 28px; font-size: 1.05rem; }
+.volba:active { transform: scale(0.97); }
+#hlasy { font-weight: 800; }
+.zdroje a { color: var(--akcent); font-weight: 700; }
+
 
 

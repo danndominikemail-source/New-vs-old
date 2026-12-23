@@ -178,3 +178,19 @@ function zobrazRozpocet() {
 rozpocetSlider.addEventListener("input", zobrazRozpocet);
 zobrazRozpocet();
 
+// Hlasování v závěru (počítadlo jen v tomto prohlížeči)
+const hlasyEl = document.getElementById("hlasy");
+let hlasy = { stary: 0, novy: 0 };
+try { hlasy = JSON.parse(localStorage.getItem("hlasy")) || hlasy; } catch (e) {}
+function zobrazHlasy() {
+  hlasyEl.textContent = "Starší flagship: " + hlasy.stary + " hlasů · Nový budget: " + hlasy.novy + " hlasů";
+}
+document.querySelectorAll(".volba").forEach((tlacitko) => {
+  tlacitko.addEventListener("click", () => {
+    hlasy[tlacitko.dataset.volba]++;
+    try { localStorage.setItem("hlasy", JSON.stringify(hlasy)); } catch (e) {}
+    zobrazHlasy();
+  });
+});
+zobrazHlasy();
+
