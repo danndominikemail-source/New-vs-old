@@ -268,6 +268,31 @@ const preklady = [
 ["– specifikace telefonů","– phone specifications","– характеристики телефонов","– specyfikacje telefonów","– Telefonspezifikationen","– especificaciones de los teléfonos","– caractéristiques des téléphones"]
 ];
 const nahrady = [
+["ŠÍLENĚ PŘEDRAŽENÝ BUDGET","INSANELY OVERPRICED BUDGET","БЕЗУМНО ДОРОГОЙ БЮДЖЕТНЫЙ","SZALEŃCZO PRZEDROŻONY BUDŻETOWY","WAHNSINNIG ÜBERTEUERTES BUDGET-HANDY","ECONÓMICO LOCAMENTE CARO","BUDGET FOLLEMENT TROP CHER"],
+["ŠÍLENĚ PŘEDRAŽENÉ","INSANELY OVERPRICED","БЕЗУМНО ДОРОГО","SZALEŃCZO PRZEDROŻONE","WAHNSINNIG ÜBERTEUERT","LOCAMENTE CARO","FOLLEMENT TROP CHER"],
+["ŠÍLENĚ PŘEDRAŽENÝ","INSANELY OVERPRICED","БЕЗУМНО ДОРОГОЙ","SZALEŃCZO PRZEDROŻONY","WAHNSINNIG ÜBERTEUERT","LOCAMENTE CARO","FOLLEMENT TROP CHER"],
+["PŘEDRAŽENÉ","OVERPRICED","ДОРОГО","PRZEDROŻONE","ÜBERTEUERT","CARO","TROP CHER"],
+["PŘEDRAŽENÝ","OVERPRICED","ДОРОГОЙ","PRZEDROŻONY","ÜBERTEUERT","CARO","TROP CHER"],
+["vybraný čip a chlazení přidají jen pár bodů Geekbench za tisíce korun navíc","a binned chip and cooling add only a few Geekbench points for thousands of crowns extra","отобранный чип и охлаждение добавляют лишь несколько баллов Geekbench за тысячи крон сверху","wyselekcjonowany chip i chłodzenie dodają tylko kilka punktów Geekbench za tysiące koron więcej","ein selektierter Chip und Kühlung bringen nur wenige Geekbench-Punkte für tausende Kronen extra","un chip seleccionado y la refrigeración añaden solo unos pocos puntos de Geekbench por miles de coronas más","une puce triée et le refroidissement n'ajoutent que quelques points Geekbench pour des milliers de couronnes en plus"],
+["vybraný čip, malý nárůst skóre za velký příplatek","a binned chip, a small score increase for a big surcharge","отобранный чип, небольшой рост результата за большую доплату","wyselekcjonowany chip, mały wzrost wyniku za dużą dopłatę","ein selektierter Chip, wenig mehr Punkte für einen großen Aufpreis","un chip seleccionado, poca subida de puntuación por un gran suplemento","une puce triée, faible gain de score pour un gros supplément"],
+["karbonová úprava","carbon edition","карбоновая версия","wersja karbonowa","Carbon-Version","versión de carbono","version carbone"],
+["aktualizace dle modelu do cca","updates depending on the model until around","обновления в зависимости от модели примерно до","aktualizacje zależnie od modelu mniej więcej do","Updates je nach Modell bis etwa","actualizaciones según el modelo hasta aproximadamente","mises à jour selon le modèle jusqu'à environ"],
+["aktualizace do cca","updates until around","обновления примерно до","aktualizacje mniej więcej do","Updates bis etwa","actualizaciones hasta aproximadamente","mises à jour jusqu'à environ"],
+["aktualizace dle modelu","updates depending on the model","обновления в зависимости от модели","aktualizacje zależnie od modelu","Updates je nach Modell","actualizaciones según el modelo","mises à jour selon le modèle"],
+["aktualizace","updates","обновления","aktualizacje","Updates","actualizaciones","mises à jour"],
+["dle modelu","depending on the model","в зависимости от модели","zależnie od modelu","je nach Modell","según el modelo","selon le modèle"],
+["do cca","until around","примерно до","mniej więcej do","bis etwa","hasta aproximadamente","jusqu'à environ"],
+["pár bodů","a few points","несколько баллов","kilka punktów","wenige Punkte","unos pocos puntos","quelques points"],
+["tisíce korun navíc","thousands of crowns extra","тысячи крон сверху","tysiące koron więcej","tausende Kronen extra","miles de coronas más","des milliers de couronnes en plus"],
+["velký příplatek","a big surcharge","большую доплату","dużą dopłatę","einen großen Aufpreis","un gran suplemento","un gros supplément"],
+["malý nárůst skóre","a small score increase","небольшой рост результата","mały wzrost wyniku","wenig mehr Punkte","poca subida de puntuación","faible gain de score"],
+["vybraný čip","a binned chip","отобранный чип","wyselekcjonowany chip","ein selektierter Chip","un chip seleccionado","une puce triée"],
+["chlazení","cooling","охлаждение","chłodzenie","Kühlung","refrigeración","refroidissement"],
+["přidají jen","add only","добавляют лишь","dodają tylko","bringen nur","añaden solo","n'ajoutent que"],
+["karbonová","carbon","карбоновая","karbonowa","Carbon","de carbono","carbone"],
+["úprava","edition","версия","wersja","Version","versión","version"],
+["pouzity","used","подержанный","używany","gebraucht","de segunda mano","d'occasion"],
+["novy","new","новый","nowy","neu","nuevo","neuf"],
 ["Novější neznamená rychlejší","Newer doesn't mean faster","Новее — не значит быстрее","Nowsze nie znaczy szybsze","Neuer heißt nicht schneller","Más nuevo no significa más rápido","Plus récent ne veut pas dire plus rapide"],
 ["Přesně tak","Exactly right","Именно так","Dokładnie tak","Genau richtig","Exactamente","Exactement"],
 ["Konečné skóre:","Final score:","Итоговый счёт:","Wynik końcowy:","Endstand:","Puntuación final:","Score final :"],
@@ -334,6 +359,7 @@ const jazykObserver = new MutationObserver(() => {
 function nastavJazyk(jazyk) {
   aktualniJazyk = jazyk;
   try { localStorage.setItem("jazyk", jazyk); } catch (e) {}
+  if (telefonyData) zobrazTelefony();
   prelozStranku();
 }
 const jazykMenu = document.querySelector(".jazyk-menu");
